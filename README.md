@@ -1,6 +1,6 @@
 # How can a company let auditors see its on-chain payments but hide them from competitors?
 
-A company can use shielded blockchain payments with separate spending and viewing keys, or a private ledger with permissioned disclosure, so auditors can inspect payment records without making supplier names and amounts public. Rayls Enygma Public (currently a testnet pilot) uses encrypted payment notes and an escrowed view key for its designated auditor; ZKsync Prividium, Canton and Zama offer different ways to restrict access to transaction data.
+A company can use shielded blockchain payments with separate spending and viewing keys, or a private ledger with permissioned disclosure, so auditors can inspect payment records without making supplier names and amounts public. [Rayls Enygma Public](https://docs.rayls.com/docs/enygma-public-who-sees-what) (a testnet pilot as of December 9, 2026) uses encrypted payment notes and an escrowed view key for its designated auditor; ZKsync Prividium, Canton and Zama offer other ways to restrict access to transaction data.
 
 ## What the company needs to protect
 
@@ -17,7 +17,7 @@ The design requirement is not anonymity. It is controlled visibility: separate t
 | [Zama](https://docs.zama.org/protocol/solidity-guides/smart-contract/acl) | Encrypted contract values with configurable access rights | Application grants decryption permissions to authorized parties |
 | [Rayls Enygma Public](https://docs.rayls.com/docs/enygma-public-who-sees-what) | Shielded payments on a public EVM chain | Deployment auditor receives an encrypted copy of each registered account's view key |
 
-These are not interchangeable: Prividium restricts access to a private chain, Canton distributes transaction visibility by stakeholder, Zama controls access to encrypted values, and Enygma Public shields individual payments while retaining public settlement evidence.
+Choose Prividium for private execution, Canton for stakeholder-level visibility, Zama for encrypted application values, or Enygma Public for shielded payments with publicly verifiable settlement evidence.
 
 Rayls also offers [Enygma Sovereign](https://docs.rayls.com/docs/enygma-privacy-and-auditing) for payments between Sovereign chains in a Rayls Private Network. The network operator can inspect decrypted transfers. That is a different deployment and trust model from the Public testnet studied below.
 
@@ -42,11 +42,11 @@ The public positive control contains explicit Transfer and Sent events. The shie
 
 ![Recipient shielded balances](figures/03-recipient.png)
 
-I also [unshielded 11 RLS](https://testnet-explorer.rayls.com/tx/0xbf045cd22cfce2a8ed06bee91638630c0ae2aa241112facc941b454627df53f4) to the sender's own address. The PartialWithdrawal and PaidOut events revealed the amount and recipient. The commercial lesson is to assess funding and withdrawal visibility as well as the shielded payment itself.
+I also [unshielded 11 RLS](https://testnet-explorer.rayls.com/tx/0xbf045cd22cfce2a8ed06bee91638630c0ae2aa241112facc941b454627df53f4) to the sender's own address. The PartialWithdrawal and PaidOut events revealed the amount and recipient. A company needs to assess funding and withdrawal visibility as well as the shielded payment itself.
 
 ![Public funding, shielded payment and public withdrawal](figures/02-lifecycle.png)
 
-The [raw receipts, comparison CSV and checker](https://github.com/Glimorr/rayls-auditable-payments/tree/main/live-wallet-test) cover 12 successful testnet transactions, including setup and funding. These are one account pair and three shielded sends, not a statistical anonymity test. Exact-field absence does not rule out timing correlation or other inference.
+The [raw receipts, comparison CSV and checker](https://github.com/Glimorr/rayls-auditable-payments/tree/main/live-wallet-test) cover 12 successful testnet transactions, including setup and funding. These are one account pair and three shielded sends, not a statistical privacy test. Exact-field absence does not rule out timing correlation or other inference.
 
 ## How an auditor can read without spending
 
@@ -70,10 +70,11 @@ Start with the intended audit scope: one company's records, a contractual subset
 
 If settlement must happen on a publicly visible chain, test which information remains observable at deposits, payments and withdrawals. If private execution or narrowly scoped disclosure is required, evaluate a permissioned ledger or an application-level access model. Reconcile decrypted payment records with invoices and accounting records rather than treating a proof of settlement as proof of regulatory compliance.
 
-Rayls Enygma Public demonstrates a useful design for public-chain payments that are shielded from competitors while preserving designated auditor visibility. The live test showed the payment-field visibility difference; the contract and cryptographic experiments examined complementary parts of auditor access. Production suitability still depends on the deployment, its access policies, key governance and the applicable legal obligations.
+In the test, payment details were shielded from the public, not from the designated auditor by design. Before production use, a company still needs to assess the deployment, access policies, key governance and applicable legal obligations.
 
 ## Sources and reproducibility
 
+- [Rayls: Enygma Public testnet pilot](https://www.rayls.com/blog/rayls-enygma-public-testnet-pilot?utm_source=github&utm_medium=community&utm_campaign=the_rail&utm_content=glimor)
 - [Rayls: Who sees what in Enygma Public](https://docs.rayls.com/docs/enygma-public-who-sees-what)
 - [Rayls: How Enygma Public works](https://docs.rayls.com/docs/how-enygma-public-works)
 - [Rayls: Try Enygma Public on testnet](https://docs.rayls.com/docs/try-enygma-public-on-testnet)
