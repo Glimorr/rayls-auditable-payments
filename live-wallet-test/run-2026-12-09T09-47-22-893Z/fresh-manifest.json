@@ -1,0 +1,122 @@
+{
+  "registration-tx.json": {
+    "url": "https://testnet-explorer.rayls.com/api/v2/transactions/0xbec6106b8b9db546c81afe59f1d942834937e6d7464e555cd32d49134dde05a9",
+    "sha256": "434d246f286b082fda6d20d26c08598a14ed2a6284de9802ad37d6ef9a70052f",
+    "at": "2026-12-09T09:48:58.361498+00:00"
+  },
+  "registration-logs.json": {
+    "url": "https://testnet-explorer.rayls.com/api/v2/transactions/0xbec6106b8b9db546c81afe59f1d942834937e6d7464e555cd32d49134dde05a9/logs",
+    "sha256": "8b665864dab374f6166d49252a4e8b35c90aecf853c44572ab2c5ee11ebeabdc",
+    "at": "2026-12-09T09:48:59.436064+00:00"
+  },
+  "shield-a-tx.json": {
+    "url": "https://testnet-explorer.rayls.com/api/v2/transactions/0x05008a48ec51b4ca3af1d09bdfb80f92f488ee5055137551dadfe4253b02e38f",
+    "sha256": "5e000ed6591d2899d708c2e7e78845d481c7b366d0ddd3155d8ad90c75bee3e4",
+    "at": "2026-12-09T09:52:37.820002+00:00"
+  },
+  "shield-a-logs.json": {
+    "url": "https://testnet-explorer.rayls.com/api/v2/transactions/0x05008a48ec51b4ca3af1d09bdfb80f92f488ee5055137551dadfe4253b02e38f/logs",
+    "sha256": "1527da677d22624f1bdb9be79effbd8f7fb1cc7980cc41b1201f64b968c31967",
+    "at": "2026-12-09T09:52:38.920338+00:00"
+  },
+  "registration-b-tx.json": {
+    "url": "https://testnet-explorer.rayls.com/api/v2/transactions/0xf2ed41d504f010de98921a5e14531004098f48c7eff14aa88acd8796f186c56b",
+    "sha256": "29e82b227bca56c71b77189004bacadc89d7e2e04c8bf975045fff836fb3838c",
+    "at": "2026-12-09T09:52:39.711958+00:00"
+  },
+  "registration-b-logs.json": {
+    "url": "https://testnet-explorer.rayls.com/api/v2/transactions/0xf2ed41d504f010de98921a5e14531004098f48c7eff14aa88acd8796f186c56b/logs",
+    "sha256": "3ec689a20ad4affedf773b4d0b7bf67940c4058cbdfaa9a533bd9ab82897860a",
+    "at": "2026-12-09T09:52:40.448861+00:00"
+  },
+  "faucet-usdr-a-tx.json": {
+    "url": "https://testnet-explorer.rayls.com/api/v2/transactions/0xc2830bd93f97efc43458ee2c4284926d5c3a9f92ab046c60f1e60a925db1f809",
+    "sha256": "d34f8d1a93fd9cfac2d9513b55894015510283e6c54f9b968bdfd7bd088cc6db",
+    "at": "2026-12-09T09:52:41.027386+00:00"
+  },
+  "faucet-usdr-a-logs.json": {
+    "url": "https://testnet-explorer.rayls.com/api/v2/transactions/0xc2830bd93f97efc43458ee2c4284926d5c3a9f92ab046c60f1e60a925db1f809/logs",
+    "sha256": "86b0b75b77342e597f9bc1515c39b65b595f6e998eba2efba8f8d4c1c631aa3e",
+    "at": "2026-12-09T09:52:41.433016+00:00"
+  },
+  "faucet-rls-a-tx.json": {
+    "url": "https://testnet-explorer.rayls.com/api/v2/transactions/0x09ccb79771af4da7c67ef5874787b6385ce9018feb0daf9632dcf48128ce1527",
+    "sha256": "ac292f455ae078647689a9f8d86176abe519b9e642cf38c53f335978991189c8",
+    "at": "2026-12-09T09:52:41.838801+00:00"
+  },
+  "faucet-rls-a-logs.json": {
+    "url": "https://testnet-explorer.rayls.com/api/v2/transactions/0x09ccb79771af4da7c67ef5874787b6385ce9018feb0daf9632dcf48128ce1527/logs",
+    "sha256": "4b28fb7fefb2137f9a054b57d2ea978b2f0dcac3587a11d0252be4b90cdf9615",
+    "at": "2026-12-09T09:52:42.237148+00:00"
+  },
+  "public-control-tx.json": {
+    "url": "https://testnet-explorer.rayls.com/api/v2/transactions/0x4d0536c55a8469ad0ef472a74345f298187d9e7c5710df75d04b1080e9220d27",
+    "sha256": "48aea51dbf3a0a3f669328b305e265cf925acce61d9d416f0b5871c2113c862f",
+    "at": "2026-12-09T10:17:33.323898+00:00"
+  },
+  "public-control-logs.json": {
+    "url": "https://testnet-explorer.rayls.com/api/v2/transactions/0x4d0536c55a8469ad0ef472a74345f298187d9e7c5710df75d04b1080e9220d27/logs",
+    "sha256": "29dfc3f646ce72529700c02e73b2af132f84828d36327e1ce2c880f3644916e9",
+    "at": "2026-12-09T10:17:35.608259+00:00"
+  },
+  "shielded-17-1-tx.json": {
+    "url": "https://testnet-explorer.rayls.com/api/v2/transactions/0x2b21f40097fd9a7a3a7b08f2b8b0479e7ab0d8859494ceb305ee30bbb8cd526c",
+    "sha256": "077d1539a4c4e08b20c6976a8dd9f72a598cbb6a8af0347c2e509f2bb847638c",
+    "at": "2026-12-09T10:18:26.690693+00:00"
+  },
+  "shielded-17-1-logs.json": {
+    "url": "https://testnet-explorer.rayls.com/api/v2/transactions/0x2b21f40097fd9a7a3a7b08f2b8b0479e7ab0d8859494ceb305ee30bbb8cd526c/logs",
+    "sha256": "94c42deeadb9f17c822cdeef85cbede03700fef3a2cd37950d6e2ff1292a261e",
+    "at": "2026-12-09T10:18:27.164640+00:00"
+  },
+  "shielded-31-tx.json": {
+    "url": "https://testnet-explorer.rayls.com/api/v2/transactions/0x5e6fe10fc44c7aed9b7654e34a1419b94fb7928e06a6c73650c937d3d862b3f9",
+    "sha256": "b94bcd06575d35ae3d5edef58dd544010eb8eca7cf67cbf9907609fa0d35508c",
+    "at": "2026-12-09T10:20:11.636574+00:00"
+  },
+  "shielded-31-logs.json": {
+    "url": "https://testnet-explorer.rayls.com/api/v2/transactions/0x5e6fe10fc44c7aed9b7654e34a1419b94fb7928e06a6c73650c937d3d862b3f9/logs",
+    "sha256": "1317cd7c94b968f836dbd1e25dbd16ff0d9a6b986f2da2460a4a5c50add3de55",
+    "at": "2026-12-09T10:20:13.070406+00:00"
+  },
+  "shielded-17-2-tx.json": {
+    "url": "https://testnet-explorer.rayls.com/api/v2/transactions/0x4a7fb6ed537bcd6a6b729ff22e968227201bc4cfbda94bc3d161a7feebd2f509",
+    "sha256": "03089461cfa1733c8222d317abb5b77844fb0635daecbda6d80804cccd822525",
+    "at": "2026-12-09T10:20:14.045170+00:00"
+  },
+  "shielded-17-2-logs.json": {
+    "url": "https://testnet-explorer.rayls.com/api/v2/transactions/0x4a7fb6ed537bcd6a6b729ff22e968227201bc4cfbda94bc3d161a7feebd2f509/logs",
+    "sha256": "774898a969bd88f7f4cbbb14f636dd68c17e11b08cbcbccadb68e4db05552cd7",
+    "at": "2026-12-09T10:20:15.013960+00:00"
+  },
+  "unshield-a-tx.json": {
+    "url": "https://testnet-explorer.rayls.com/api/v2/transactions/0xbf045cd22cfce2a8ed06bee91638630c0ae2aa241112facc941b454627df53f4",
+    "sha256": "117797d5265836e95b5e2161e08b76c00d2337966daf70316c9e8f0087b90c38",
+    "at": "2026-12-09T10:21:34.733189+00:00"
+  },
+  "unshield-a-logs.json": {
+    "url": "https://testnet-explorer.rayls.com/api/v2/transactions/0xbf045cd22cfce2a8ed06bee91638630c0ae2aa241112facc941b454627df53f4/logs",
+    "sha256": "a9756f09121b253c3317544a3931e88bcd598f8bd8e3a278b7a4d512b0d19b3f",
+    "at": "2026-12-09T10:21:36.170763+00:00"
+  },
+  "faucet-rls-b-tx.json": {
+    "url": "https://testnet-explorer.rayls.com/api/v2/transactions/0xa0d6dad07355519cbb80c2f1b8707701659183d15f65872ffe95cdb401718408",
+    "sha256": "33e8e4a0a788da7a129de3a780dea1eb6b16f8e58f3d02f2b99804da5436ce4f",
+    "at": "2026-12-09T10:22:08.155783+00:00"
+  },
+  "faucet-rls-b-logs.json": {
+    "url": "https://testnet-explorer.rayls.com/api/v2/transactions/0xa0d6dad07355519cbb80c2f1b8707701659183d15f65872ffe95cdb401718408/logs",
+    "sha256": "da6ff4dae42449d24e6bf4bf6efabc5453d5785514201e04c625754c1c9ae477",
+    "at": "2026-12-09T10:22:08.567269+00:00"
+  },
+  "faucet-usdr-b-tx.json": {
+    "url": "https://testnet-explorer.rayls.com/api/v2/transactions/0x677b1b1ad55ad4984e2d455c2e8c04b380a107dfb3e79f0c5900b1151f9bd84a",
+    "sha256": "01d17490cbb153a2fcf864d7e0b37c3e911527ae8f0cae427880c37be5ed1563",
+    "at": "2026-12-09T10:22:08.992663+00:00"
+  },
+  "faucet-usdr-b-logs.json": {
+    "url": "https://testnet-explorer.rayls.com/api/v2/transactions/0x677b1b1ad55ad4984e2d455c2e8c04b380a107dfb3e79f0c5900b1151f9bd84a/logs",
+    "sha256": "8055bd938c6d48d2fdddb9e12b0b899ab71a7480ec2a2b26f51af6e96b63c820",
+    "at": "2026-12-09T10:22:09.971159+00:00"
+  }
+}

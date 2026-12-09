@@ -1,0 +1,30 @@
+{
+  "created_utc": "2026-12-09T09:35:34.463500+00:00",
+  "scope": "Compile explorer-supplied fully verified UserRegistry and UserRegistryProxy source with solc 0.8.28 and recorded optimizer/EVM settings; fresh in-memory Hardhat chain. Local control-plane tests only. Synthetic byte buffers of correct length are not encrypted secrets and do not demonstrate decryption or spending authority. No live-chain calls or keys.",
+  "runs": 3,
+  "unit": "One fresh implementation and proxy deployment per run, distinct role assignments",
+  "expected": {
+    "first_auditor_active": true,
+    "observer_inactive": true,
+    "ordinary_registration": true,
+    "public_ciphertexts_match": true,
+    "short_view_public_key_rejected": "InvalidPkViewLength",
+    "short_audit_capsule_rejected": "InvalidMlKemAuditCtLength",
+    "short_audit_envelope_rejected": "InvalidAesAuditCtLength",
+    "observer_add_rejected": "NotAuditor",
+    "owner_add_rejected": "NotAuditor",
+    "authorized_add": true,
+    "pending_not_active": true,
+    "pending_add_rejected": "NotAuditor",
+    "uninvited_personal_key_rejected": "NotAdded",
+    "pending_personal_key": true,
+    "observer_grant_rejected": "NotAuditor",
+    "short_grant_rejected": "InvalidMlKemAuditCtLength",
+    "auditor_grant": true,
+    "new_auditor_active": true,
+    "public_encrypted_copy": true,
+    "new_auditor_can_add": true,
+    "owner_close_import": true,
+    "import_after_close_rejected": "ImportNotOpen"
+  }
+}

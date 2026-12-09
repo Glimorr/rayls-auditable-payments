@@ -1,0 +1,22 @@
+{
+  "created_utc": "2026-12-09T09:46:05.610742+00:00",
+  "scope": "Fresh testnet only, two newly created disposable accounts, no real funds and no existing wallet credentials; normal wallet UI and faucet limits. Testnet chain ID 7295799. Use public explorer and independently record own transaction ground truth. No unauthorized auditor access.",
+  "planned_sequence": [
+    "register A and B",
+    "record both opening balances and funding source",
+    "transparent transfer control if supported by normal wallet",
+    "shield test RLS and USDr if public balance available",
+    "send repeated shielded USDr amounts 0.25, 0.50, 0.25 from A to B if funds and fees permit",
+    "record sender/recipient wallet state and hashes",
+    "unshield 0.25 USDr to own address if permitted",
+    "retrieve public explorer transaction and logs for every hash"
+  ],
+  "expected_observations": [
+    "registration exposes public keys and encrypted audit material",
+    "transparent transfer exposes amount and addresses",
+    "shield/unshield exposes boundary movement",
+    "shielded transfer does not expose plaintext payment amount or recipient in normal decoded payment fields",
+    "fees and transaction metadata remain observable"
+  ],
+  "limitations": "No claim of statistical anonymity or live auditor decryption; if faucet or passkey unavailable report blocker, do not bypass service controls. Any change to sequence documented."
+}

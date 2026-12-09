@@ -1,0 +1,5 @@
+node_modules/
+*.pem
+.env
+evidence/20261209T092950Z/registry-proxy.json
+evidence/20261209T092950Z/registry-implementation.json

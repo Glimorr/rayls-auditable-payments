@@ -1,0 +1,15 @@
+{
+  "recorded_utc": "2026-12-09T09:51:26.298784+00:00",
+  "original_protocol_sha256": "700b013f383830685504d3503a6b2b3111d58b2c6352c06d1acbdad0ab8c7db6",
+  "reason": "Browser runner can reach the unique RLS shield and Send links; the two generic Shield links require additional selector support. RLS is a test token rather than a stablecoin, so scope is token-payment visibility, not stablecoin performance. Use RLS for the primary matched control, with USDr if reachable.",
+  "A": "0x61FbC74bf2E573F1be03BbDA4DA8d3EfBe7fCD3D",
+  "B": "0x2a1207Ba2f1958b431FbC6Ab22135585606b6fa0",
+  "planned_public_control_rls": "17",
+  "planned_shielded_rls": [
+    "17",
+    "31",
+    "17"
+  ],
+  "planned_unshield_rls": "11",
+  "stop": "Stop on insufficient balance, any rate limit, or unsupported wallet flow; no additional faucet requests. All only on testnet."
+}
