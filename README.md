@@ -6,7 +6,7 @@ A company can use shielded blockchain payments with separate spending and viewin
 
 Imagine a company paying two suppliers whose prices are commercially sensitive. Its finance team needs to reconcile invoices, its auditor needs the payment records, and competitors should not be able to reconstruct the company's purchasing relationships just by opening a block explorer.
 
-The design requirement is not anonymity. It is controlled visibility: separate the ability to inspect payments from the ability to spend funds, and decide who is trusted to see the records.
+The company needs controlled visibility: separate the ability to inspect payments from the ability to spend funds, and decide who is trusted to see the records.
 
 ## Four ways to provide confidential, auditable payments
 
@@ -64,7 +64,18 @@ A separate [local cryptographic component experiment](https://github.com/Glimorr
 
 ![Local cryptographic and registry authorization checks](figures/05-local-tests.png)
 
-Neither experiment accessed the live auditor's key or decrypted live auditor records. The [official visibility documentation](https://docs.rayls.com/docs/enygma-public-who-sees-what) states that Rayls is the testnet auditor, and that the deployment auditor can inspect every shielded payment in that deployment. Filtering an export by period does not make the underlying auditor key company-specific. That broad access is a governance decision the company must understand.
+### Testing the actual wallet cryptography
+
+I retrieved the [Enygma Public wallet's cryptographic WASM](https://enygma-testnet.rayls.com/assets/crypto-DMoo9bIP.wasm) and verified its SHA-256 against the expected digest in the [public wallet build](https://enygma-testnet.rayls.com/assets/index-C4DKo1OO.js). Using the native component in Node.js and offline Chromium, I generated fresh synthetic keys and 48 payment notes across six key-pair sessions.
+
+The authorized local auditor recovered the escrowed view key and opened all 48 notes; the recipient independently recovered the same token identifier, amount and salt. An unrelated key and altered ciphertext were rejected in every corresponding test. Recomputed commitments also matched. All 480 predeclared checks passed ([protocols, runners and results](native-wallet-test/)).
+
+![Native wallet crypto test: 48 authorized recoveries and zero unrelated-key recoveries](figures/07-native-crypto.png)
+
+These are synthetic notes processed by the actual wallet cryptographic component, not additional live transactions, a full payment-proof test or recovery of the deployed auditor's records. The two runtimes ran on the same host.
+
+
+None of these experiments accessed the live auditor's key or decrypted live auditor records. The [official visibility documentation](https://docs.rayls.com/docs/enygma-public-who-sees-what) states that Rayls is the testnet auditor, and that the deployment auditor can inspect every shielded payment in that deployment. Filtering an export by period does not make the underlying auditor key company-specific. That broad access is a governance decision the company must understand.
 
 ## What a company should require before deployment
 
@@ -76,7 +87,9 @@ In the test, payment details were shielded from the public, not from the designa
 
 ## Fresh node verification
 
-On December 9, a separate [official Rayls testnet RPC check](recording/observed/rpc-all.txt) matched all 12 original receipts against the explorer data, including block inclusion, calldata and raw logs. The [fresh explorer check](recording/observed/live-all.txt) also matched all 12. At fixed block 27,692,553, the [registry check](recording/observed/deployment.txt) confirmed the ERC1967 implementation slot and exact runtime bytecode for both proxy and implementation. The public registry listed seven auditor accounts, four active at that block; this does not identify four distinct auditing organizations or establish company-specific access. The [earlier state query](recording/observed/deployment-at-withdrawal.txt) was unavailable because the node prunes older state, so the active-role count is not asserted for the payment block. See the [read-only verification guide](recording/README.md).
+On December 9, a separate [official Rayls testnet RPC check](recording/observed/rpc-all.txt) matched all 12 original receipts against the explorer data, including block inclusion, calldata and raw logs. The [fresh explorer check](recording/observed/live-all.txt) also matched all 12. At fixed block 27,692,553, the [registry check](recording/observed/deployment.txt) confirmed the ERC1967 implementation slot and exact runtime bytecode for both proxy and implementation. The public registry listed seven auditor accounts, four active at that block; this does not identify four distinct auditing organizations or establish company-specific access. The [earlier state query](recording/observed/deployment-at-withdrawal.txt) was unavailable because the node prunes older state, so the active-role count is not asserted for the payment block. A subsequent check at block 27,693,409 preserved [52 exact RPC responses](evidence/rpc-raw/20261209T132828Z/manifest.json), including all 12 receipts and the registry snapshot. An offline replay independently recomputes the comparisons from those saved responses. See the [read-only verification guide](recording/README.md).
+
+![Twelve original testnet receipts matched and 52 raw node responses preserved](figures/08-node-verification.png)
 
 ## Sources and reproducibility
 

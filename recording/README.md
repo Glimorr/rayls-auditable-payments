@@ -37,3 +37,15 @@ linked explorer and public evidence files.
 Recorded terminal outputs (not fresh until you rerun): observed/*.txt.
 Original payment execution was on 2026-12-09; this guide records later
 read-only verification, not new payments. The screenshots are testnet-only.
+
+## Additional recording commands
+
+| Command | Purpose |
+|---|---|
+| python3 -B recording/verify_read_only.py receipt --case public-control | Fresh public receipt, event counts and exact-field results |
+| python3 -B recording/verify_read_only.py receipt --case shielded-17-1 | Fresh matched shielded receipt |
+| python3 -B recording/verify_read_only.py saved-receipt --case shielded-17-1 | Explicitly saved receipt, no network |
+| python3 -B recording/verify_read_only.py native | Recompute 480 recorded native-component checks from both protocols/results |
+| python3 -B recording/verify_read_only.py raw | Replay 52 saved RPC responses and recheck 12 receipts, code and registry role counts |
+
+The public control also contains shielded fee-settlement events. Do not claim that the presence of encrypted notes alone distinguishes the two modes. Use the matched payment fields. Native-component tests and raw replay do not make fresh payments or access a live auditor key. The separate collector is not a recording command.

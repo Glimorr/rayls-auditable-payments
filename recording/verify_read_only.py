@@ -215,6 +215,75 @@ def mode_recipient():
         print(r['stage'],'|',r['at'][:19],'UTC')
         print('  Public:',r['public_rls'],'| Shielded:',r['shielded_rls'],'test RLS')
     print('Saved wallet observations, not fresh private balance queries.')
+def mode_native():
+    heading('NATIVE WALLET CRYPTO | saved offline experiment results')
+    p=ROOT/'native-wallet-test';total=0;notes=0
+    for pn,rn,sn,label in [('protocol.json','results.json','native_test.cjs','Node.js'),('browser-protocol.json','browser-results.json','browser_test.cjs','Offline Chromium')]:
+        spec=load(p/pn);r=load(p/rn)
+        require(sha(p/pn)==r['protocol_sha256'] and sha(p/sn)==r['runner_sha256'],'native test digest mismatch')
+        require(r['wasm_sha256']==spec['wasm_sha256'] and r['bundle_sha256']==spec['bundle_sha256'],'native source digest mismatch')
+        require(spec['created_utc']<=r['started'],'native protocol chronology mismatch')
+        rows=r['rows'];require(len(rows)==spec['sessions']*spec['samples_per_session'] and len({(x['session'],x['sample']) for x in rows})==len(rows),'native sample count mismatch')
+        print(label,'|',len(rows),'synthetic payment notes')
+        for k in spec['expected']:
+            n=sum(x['checks'].get(k) is True for x in rows)
+            require(n==len(rows)==r['totals'][k],'native result mismatch: '+k)
+            print(f'  {k:32} {n:2}/{len(rows)}');total+=n
+        notes+=len(rows)
+    print('TOTAL',total,'checks across',notes,'synthetic notes, two runtimes.')
+    print('Native crypto component, not live auditor decryption or spend proof.')
+def mode_raw():
+    heading('SAVED RAW NODE RESPONSES | offline replay')
+    p=ROOT/'evidence/rpc-raw/20261209T132828Z';m=load(p/'manifest.json')
+    require(all(v=='PASS' for v in m['status'].values()),'raw collection did not pass')
+    cache={}
+    for r in m['records']:
+        f=p/r['file'];require(sha(f)==r['sha256'],'raw response digest mismatch')
+        req=r['request'];key=json.dumps([req['method'],req['params']],sort_keys=True);obj=load(f)
+        require('result' in obj and obj['result'] is not None and not r['has_error'],'raw response error')
+        if key in cache:require(cache[key]==obj['result'],'inconsistent repeated response')
+        cache[key]=obj['result']
+    def replay(method,params):return cache[json.dumps([method,params],sort_keys=True)]
+    global rpc
+    old=rpc;rpc=replay
+    try:
+        require(int(rpc('eth_chainId',[]),16)==7295799,'chain mismatch')
+        for n in sorted(x.name[:-8] for x in LIVE.glob('*-tx.json')):
+            t,y=node_pair(n);print(n,'| block',t['block_number'],'| MATCH')
+        block=rpc('eth_blockNumber',[]);bh=rpc('eth_getBlockByNumber',[block,False])['hash']
+        print('Registry snapshot block:',int(block,16),bh)
+        proxy='0xA473291FFb33e2276F364fAE169f03c4406719e9';impl='0x2b42b07DB605Aea29Ef2768D249cE8d17c4267F4'
+        slot='0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc'
+        require(rpc('eth_getStorageAt',[proxy,slot,block])[-40:].lower()==impl[2:].lower(),'snapshot implementation mismatch')
+        for addr,digest,size in [(proxy,'e827b69af8d452d9928fb04dfd803223d485cbe6cdae0a2c699c27d284d98f4f',170),(impl,'eae98b6ca2dffb223e26dfadeeebf4f6c59763aaf4f6aef0edfd77e11d054eee',15168)]:
+            code=bytes.fromhex(rpc('eth_getCode',[addr,block])[2:]);require(len(code)==size and hashlib.sha256(code).hexdigest()==digest,'snapshot code mismatch')
+        raw=rpc('eth_call',[{'to':proxy,'data':'0xc9edaba7'},block])[2:]
+        off=int(raw[:64],16)*2;count=int(raw[off:off+64],16)
+        accounts=[raw[off+64*(i+1)+24:off+64*(i+2)] for i in range(count)]
+        active=sum(int(rpc('eth_call',[{'to':proxy,'data':'0x49b90557'+a.rjust(64,'0')},block]),16) for a in accounts)
+        require(count==7 and active==4,'recorded role count mismatch')
+        print('Saved registry role counts:',count,'listed,',active,'active')
+    finally:rpc=old
+    print(len(m['records']),'raw response hashes verified; 12 receipts replayed.')
+    print('Offline replay, not a fresh network query.')
+def mode_receipt(name, saved=False):
+    require(name in CASES,'choose a known lifecycle case')
+    heading('SAVED EXPLORER RECEIPT' if saved else 'FRESH EXPLORER RECEIPT | read-only')
+    t,l=pair(name) if saved else check_fresh(name)
+    stable(t,l);receipt_line(name,t,l)
+    print('Known test amount:',CASES[name],'RLS')
+    print('Outer sender:',t['from']['hash'])
+    print('Outer target:',t['to']['hash'])
+    print('Outer calldata:',(len(t['raw_input'])-2)//2,'bytes')
+    names=[(e.get('decoded') or {}).get('method_call','Unknown').split('(')[0] for e in l['items']]
+    print('Event counts:',dict(collections.Counter(names)))
+    if name in list(CASES)[:4]:
+        f=fields(name,t,l);require(f==[name=='public-control']*6,'unexpected fields')
+        print('Exact sender / recipient / amount in calldata:',*['YES' if x else 'NO' for x in f[:3]])
+        print('Exact sender / recipient / amount in decoded logs:',*['YES' if x else 'NO' for x in f[3:]])
+    print('Explorer:',API.replace('/api/v2/','/tx/')+t['hash'])
+    print('Saved evidence only.' if saved else 'Fresh retrieval matched saved stable fields.')
+    print('Outer relayer metadata is public. Exact-field check is not a general inference test.')
 def mode_selftest():
     heading('CHECKER SENSITIVITY | in-memory fixtures only')
     import copy
@@ -236,12 +305,13 @@ def mode_selftest():
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--block',type=int,help='fixed block height for deployment checks')
-    p.add_argument('mode',choices=['live','live-all','archived','boundary','registry','crypto','history','integrity','rpc','rpc-all','deployment','registration','recipient','selftest','summary'])
+    p.add_argument('--case',choices=list(CASES),default='public-control')
+    p.add_argument('mode',choices=['live','live-all','archived','boundary','registry','crypto','history','integrity','rpc','rpc-all','deployment','registration','recipient','native','raw','receipt','saved-receipt','selftest','summary'])
     args=p.parse_args()
-    actions={'live':lambda:mode_live(False),'live-all':lambda:mode_live(True),'archived':mode_archived,'boundary':mode_boundary,'registry':mode_registry,'crypto':mode_crypto,'history':mode_history,'integrity':mode_integrity,'rpc':mode_rpc,'rpc-all':lambda:mode_rpc(True),'deployment':lambda:mode_deployment(args.block),'registration':mode_registration,'recipient':mode_recipient,'selftest':mode_selftest}
+    actions={'live':lambda:mode_live(False),'live-all':lambda:mode_live(True),'archived':mode_archived,'boundary':mode_boundary,'registry':mode_registry,'crypto':mode_crypto,'history':mode_history,'integrity':mode_integrity,'rpc':mode_rpc,'rpc-all':lambda:mode_rpc(True),'deployment':lambda:mode_deployment(args.block),'registration':mode_registration,'recipient':mode_recipient,'native':mode_native,'raw':mode_raw,'receipt':lambda:mode_receipt(args.case),'saved-receipt':lambda:mode_receipt(args.case,True),'selftest':mode_selftest}
     try:
         if args.mode=='summary':
-            for f in (mode_archived,mode_boundary,mode_registration,mode_recipient,mode_registry,mode_crypto,mode_history,mode_integrity,mode_selftest): f()
+            for f in (mode_archived,mode_boundary,mode_registration,mode_recipient,mode_registry,mode_crypto,mode_native,mode_raw,mode_history,mode_integrity,mode_selftest): f()
         else: actions[args.mode]()
         print('\nPASS |',args.mode.upper(),'|',utc())
     except (ValueError,KeyError,OSError,subprocess.SubprocessError) as e:

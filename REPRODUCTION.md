@@ -20,3 +20,6 @@ All amounts are test tokens. Only one account pair and three shielded transfers 
 
 ## Read-only recording checks
 See [recording/README.md](recording/README.md). The official node and explorer were cross-checked for all 12 original receipts on December 9. A fresh clone reran the registry tests (66/66 additional checks, same host). The original two runs remain intact. Historical role state was pruned; do not treat current state as historical.
+
+## Native wallet component and exact node archive
+See [native-wallet-test/README.md](native-wallet-test/README.md) for the official hash-pinned binary and both offline test runtimes. See [recording/README.md](recording/README.md) for native and raw modes. The 52-response raw RPC archive is a saved snapshot. The recorder replays it without contacting the network or writing files; collect_rpc_evidence.py is a separate archival tool that writes a new timestamped directory. Do not run the collector when recording.
