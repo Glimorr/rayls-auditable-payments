@@ -56,7 +56,9 @@ I checked this registration structure against a [fresh registration transaction]
 
 ![Spend key and audit view key separation](figures/04-audit.png)
 
-To check the authorization logic, I separately compiled the explorer-verified [UserRegistry implementation](https://testnet-explorer.rayls.com/address/0x2b42b07DB605Aea29Ef2768D249cE8d17c4267F4) and [proxy](https://testnet-explorer.rayls.com/address/0xA473291FFb33e2276F364fAE169f03c4406719e9) with Solidity 0.8.28. The runtime bytecode matched the explorer after masking seven constructor-dependent immutable locations in the implementation; the proxy matched exactly. Across six local deployments, 132 of 132 predeclared checks passed, including rejection of unauthorized auditor invitations and key handovers, and activation only after authorized handover in the ordinary onboarding path.
+To check the authorization logic, I separately compiled the explorer-verified [UserRegistry implementation](https://testnet-explorer.rayls.com/address/0x2b42b07DB605Aea29Ef2768D249cE8d17c4267F4) and [proxy](https://testnet-explorer.rayls.com/address/0xA473291FFb33e2276F364fAE169f03c4406719e9) with Solidity 0.8.28. The runtime bytecode matched the explorer after masking seven constructor-dependent immutable locations in the implementation; the proxy matched exactly. Across the original six local deployments, 132 of 132 predeclared checks passed, including rejection of unauthorized auditor invitations and key handovers, and activation only after authorized handover in the ordinary onboarding path.
+
+A fresh public-repository clone on the same host reproduced another 66 of 66 checks across three local deployments ([results](local-registry-test/public-clone-results.json)). The total is 198 checks across nine local deployments, not nine independent machines.
 
 A separate [local cryptographic component experiment](https://github.com/Glimorr/rayls-auditable-payments/tree/main/research) used 24 synthetic view secrets across three key-pair sessions. The authorized local key recovered all 24; an unrelated key and altered ciphertext or associated data were rejected in every corresponding test. All 192 recorded checks matched the protocol. This is a local model with specified HKDF and serialization assumptions, not a reproduction of the deployed wallet's complete cryptographic implementation.
 
@@ -72,6 +74,10 @@ If settlement must happen on a publicly visible chain, test which information re
 
 In the test, payment details were shielded from the public, not from the designated auditor by design. Before production use, a company still needs to assess the deployment, access policies, key governance and applicable legal obligations.
 
+## Fresh node verification
+
+On December 9, a separate [official Rayls testnet RPC check](recording/observed/rpc-all.txt) matched all 12 original receipts against the explorer data, including block inclusion, calldata and raw logs. The [fresh explorer check](recording/observed/live-all.txt) also matched all 12. At fixed block 27,692,553, the [registry check](recording/observed/deployment.txt) confirmed the ERC1967 implementation slot and exact runtime bytecode for both proxy and implementation. The public registry listed seven auditor accounts, four active at that block; this does not identify four distinct auditing organizations or establish company-specific access. The [earlier state query](recording/observed/deployment-at-withdrawal.txt) was unavailable because the node prunes older state, so the active-role count is not asserted for the payment block. See the [read-only verification guide](recording/README.md).
+
 ## Sources and reproducibility
 
 - [Rayls: Enygma Public testnet pilot](https://www.rayls.com/blog/rayls-enygma-public-testnet-pilot?utm_source=github&utm_medium=community&utm_campaign=the_rail&utm_content=glimor)
@@ -84,5 +90,5 @@ In the test, payment details were shielded from the public, not from the designa
 - [Zama: Access Control List](https://docs.zama.org/protocol/solidity-guides/smart-contract/acl)
 - [Original evidence and reproduction instructions](https://github.com/Glimorr/rayls-auditable-payments)
 
-Research date: December 9, 2026. All live amounts are test RLS, not money or a stablecoin benchmark. Explorer data was independently retrieved from the wallet's confirmation links; independent node RPC authentication was not completed.
+Research date: December 9, 2026. All live amounts are test RLS, not money or a stablecoin benchmark. Explorer data was independently retrieved from the wallet's confirmation links; a later [official node cross-check](recording/observed/rpc-all.txt) matched all 12 original receipts.
 

@@ -1,0 +1,8 @@
+
+NOT VERIFIED | DEPLOYMENT | RPC unavailable: {'code': -32603, 'message': 'state at block #27672886 is pruned'}
+
+========================================================================
+LIVE NODE + VERIFIED SOURCE | fixed block
+========================================================================
+Block: 27672885 | chain 7295799
+0xfa0cfb6b4fe8c58add528f309146af77fa2f8a28cc7000b4cafd8a9599ab3fe5

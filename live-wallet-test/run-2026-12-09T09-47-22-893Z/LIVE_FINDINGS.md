@@ -15,3 +15,6 @@ Three shielded sends, one public positive control, one pair of controlled accoun
 ## Reproduction
 Run python3 verify_live.py from the run directory. It checks manifests and reconstructs the comparison. The output uses B as recipient of matched payments; for shielding/unshielding use the explicit event semantics, not the generic B-literal columns. Re-fetch each exact explorer endpoint from fresh-manifest.json if desired; hashes are of captured responses and mutable explorer metadata may differ. Selected screenshot candidates include 008-A-snap.png, 031-A-snap.png, 032-B-snap.png, 038-A-snap.png, 046-A-snap.png, 047-B-snap.png, 053-A-snap.png, 055-B-snap.png, 061-A-snap.png and final balance snapshots. Verify visually before use.
 
+
+## Subsequent verification (December 9)
+The official RPC later responded; see ../../recording/observed/rpc-all.txt and live-all.txt. All 12 original receipts matched. Historical registry state at withdrawal block was pruned; current fixed-block state is recorded separately. The original collection limitation above is historical, not the current receipt status.

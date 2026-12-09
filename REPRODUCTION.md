@@ -6,7 +6,7 @@ This package contains only selected original evidence and scripts. The private r
 Run `python3 live-wallet-test/run-2026-12-09T09-47-22-893Z/verify_live.py` from the repository root. It validates the captured files and regenerates the six-case CSV and JSON. The two protocol files and LIVE_FINDINGS.md explain the pre-payment amendment and session timeout. The generic B-address detection columns apply to the matched transfers only; use event semantics for deposits/withdrawals.
 
 ## Local registry experiment
-With curl installed, run `python3 fetch_registry_sources.py` to retrieve verified source from the explorer. This may return changed metadata; the original source response digests are in source-manifest.json. Use Node 22 and `cd local-registry-test && npm ci --ignore-scripts`. The runner refuses to overwrite results: rename portable-repeat-results.json in a working copy before `node test_registry_portable.cjs`. The runner uses separately compiled source bundles and compares their runtime bytecode with explorer-reported bytes. Original and repeated runs have 66/66 checks each. The failed first compile is preserved as text. No live RPC authentication or live auditor decryption is claimed.
+With curl installed, run `python3 fetch_registry_sources.py` to retrieve verified source from the explorer. This may return changed metadata; the original source response digests are in source-manifest.json. Use Node 22 and `cd local-registry-test && npm ci --ignore-scripts`. The runner refuses to overwrite results: rename portable-repeat-results.json in a working copy before `node test_registry_portable.cjs`. The runner uses separately compiled source bundles and compares their runtime bytecode with explorer-reported bytes. Original and repeated runs have 66/66 checks each. The failed first compile is preserved as text. No live auditor decryption is claimed. Later node cross-checks are separately recorded in recording/observed/.
 
 ## Local escrow experiment
 In a working copy, install Python cryptography 46.0.5 and use OpenSSL 3.5.5 with ML-KEM-768. Rename the saved local-escrow-results.json before running `python3 research/test_local_escrow.py`. This is a synthetic cryptographic component model, not deployed client interoperability.
@@ -17,3 +17,6 @@ research/historical-direct-vault-summary.csv summarizes the 91 unique direct-add
 ## Publication boundary
 All amounts are test tokens. Only one account pair and three shielded transfers were tested live. The local experiments do not verify deployed auditor decryption. The archive records a pre-payment change from proposed USDr payments to test RLS; no stablecoin-specific results are claimed.
 
+
+## Read-only recording checks
+See [recording/README.md](recording/README.md). The official node and explorer were cross-checked for all 12 original receipts on December 9. A fresh clone reran the registry tests (66/66 additional checks, same host). The original two runs remain intact. Historical role state was pruned; do not treat current state as historical.
