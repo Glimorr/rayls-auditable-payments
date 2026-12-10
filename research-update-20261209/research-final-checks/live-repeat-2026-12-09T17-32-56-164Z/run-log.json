@@ -1,0 +1,58 @@
+[
+  {
+    "utc": "2026-12-09T17:33:03.346Z",
+    "event": "created",
+    "id": "C",
+    "name": "glw2r30217a48"
+  },
+  {
+    "utc": "2026-12-09T17:33:07.215Z",
+    "event": "faucet completed",
+    "id": "C"
+  },
+  {
+    "utc": "2026-12-09T17:33:37.042Z",
+    "event": "registered",
+    "id": "C",
+    "name": "glw2r30217a48",
+    "address": "0x35F5061bf6CAc583A50c88544315a61155EC6580"
+  },
+  {
+    "utc": "2026-12-09T17:33:41.700Z",
+    "event": "created",
+    "id": "D",
+    "name": "glw2rf15e97f7"
+  },
+  {
+    "utc": "2026-12-09T17:33:44.562Z",
+    "event": "faucet completed",
+    "id": "D"
+  },
+  {
+    "utc": "2026-12-09T17:34:10.971Z",
+    "event": "registered",
+    "id": "D",
+    "name": "glw2rf15e97f7",
+    "address": "0x8b659ab3f331983DF7F27fcCeE6E48F32644ED28"
+  },
+  {
+    "utc": "2026-12-09T17:34:15.462Z",
+    "event": "shield submitted",
+    "hash": "0x9bb1a8ebfc84ce54bae9996fd78a7695aabc53c87c00ad00f4f2353ef42eab60"
+  },
+  {
+    "utc": "2026-12-09T17:34:24.694Z",
+    "event": "payment submitted",
+    "label": "public-23",
+    "amount": 23,
+    "mode": "public",
+    "hash": "0x9bb1a8ebfc84ce54bae9996fd78a7695aabc53c87c00ad00f4f2353ef42eab60",
+    "sender": "0x35F5061bf6CAc583A50c88544315a61155EC6580",
+    "recipient": "0x8b659ab3f331983DF7F27fcCeE6E48F32644ED28"
+  },
+  {
+    "utc": "2026-12-09T17:35:10.039Z",
+    "event": "STOP",
+    "error": "TimeoutError: locator.waitFor: Timeout 45000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByText('Sent 23 $RLS').first() to be visible\u001b[22m\n"
+  }
+]

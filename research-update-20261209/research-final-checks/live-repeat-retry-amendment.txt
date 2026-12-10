@@ -1,0 +1,1 @@
+Retry protocol amendment: one fresh pair only, no retries of faucet per account; prior C/D pair registered and shielded but no matched payment. Stale hash detection fixed by comparing prior links, focus sender before approval, wait for completed result; no rate limit observed, stop on service failure. Same predeclared amounts, no result replacement.

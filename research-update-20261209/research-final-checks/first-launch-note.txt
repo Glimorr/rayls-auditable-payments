@@ -1,0 +1,1 @@
+First browser launch failed before account creation because the NTFS temporary profile was incompatible. Ephemeral browser profile moved to RAM. Subsequent first pair aborted during passkey approval; stale shielding hash excluded. Original private logs retained on E:. No failed attempt is counted as a payment.

@@ -1,0 +1,15 @@
+{
+  "scope": "Offline synthetic note ownership experiment using hash-pinned official wallet crypto/prover and explorer verified Transfer2in verifier runtime installed only on local Hardhat chain. Two synthetic owned input notes, two outputs, 16-level Merkle tree. Auditor decrypts both input notes via escrowed view seed. Valid spend key proof must verify and contain the precomputed root. Recovered view seed substituted as spending secret must not verify against the same known root; independently generated unrelated valid spend secret must not verify against same root. Accept negative case only if proof rejected by circuit or verifier, or proof public root differs; no transactions to live network. No claim of universal security or actual auditor key use.",
+  "expected": {
+    "positive": "verified proof bound to known root",
+    "negative": "no valid proof bound to known root",
+    "read": "both synthetic notes recovered"
+  },
+  "sessions": 3,
+  "artifacts": {
+    "prover": "6844adbe3565bc513c69b37ecd2414496dceb5c73708da0372e74e839e900a66",
+    "provingKey": "7772fb90020292e8218631eb4cda82a278dac92cc94c2b82dc55932f79a83db4",
+    "verifier": "0x17Cf44e127a0BF88c3a79d6F5DB5664F362d62b7"
+  },
+  "created_utc": "2026-12-09"
+}

@@ -1,0 +1,12 @@
+{
+  "registry-proxy.json": {
+    "url": "https://testnet-explorer.rayls.com/api/v2/smart-contracts/0xA473291FFb33e2276F364fAE169f03c4406719e9",
+    "sha256": "12f8b8761c312a4e0b658442de54997745132fb2c90cac4fd134fecfb8a61cee",
+    "fetched_at_utc": "2026-12-09T09:30:36.567401+00:00"
+  },
+  "registry-implementation.json": {
+    "url": "https://testnet-explorer.rayls.com/api/v2/smart-contracts/0x2b42b07DB605Aea29Ef2768D249cE8d17c4267F4",
+    "sha256": "872fbe73c3ee1011036c47ba43bf5a011a1b181fbee9d5d10c4449b8fb8d52bb",
+    "fetched_at_utc": "2026-12-09T09:30:38.128145+00:00"
+  }
+}

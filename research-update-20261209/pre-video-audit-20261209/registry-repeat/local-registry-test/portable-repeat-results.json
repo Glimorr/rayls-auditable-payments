@@ -1,0 +1,175 @@
+{
+  "started": "2026-12-09T16:53:30.997Z",
+  "finished": "2026-12-09T16:53:32.257Z",
+  "local_chain_id": "31337",
+  "compiler": "0.8.28+commit.7893614a.Emscripten.clang",
+  "source_input_sha256": "14fad502ca78d7541285ede6ecbc36df3f73761912a0dd6583549f0075d46d8c",
+  "protocol_sha256": "c33287cb6eeaf1f1c4a292759009bb8009cb449c6a1a9c7994a0c1b171bb80f0",
+  "script_sha256": "fb1b8bc7aaf01bc7b0c9b691d7fbd15eeae1cd94136b5bb3c3c03cc8053e23d7",
+  "bytecode": {
+    "registry": {
+      "full_match_after_immutable_mask": true,
+      "executable_match_after_immutable_mask": true,
+      "explorer_bytes": 15168,
+      "compiled_bytes": 15168,
+      "immutable_ranges": [
+        {
+          "length": 32,
+          "start": 3291
+        },
+        {
+          "length": 32,
+          "start": 2463
+        },
+        {
+          "length": 32,
+          "start": 2527
+        },
+        {
+          "length": 32,
+          "start": 2914
+        },
+        {
+          "length": 32,
+          "start": 2978
+        },
+        {
+          "length": 32,
+          "start": 3123
+        },
+        {
+          "length": 32,
+          "start": 3364
+        }
+      ]
+    },
+    "proxy": {
+      "full_match_after_immutable_mask": true,
+      "executable_match_after_immutable_mask": true,
+      "explorer_bytes": 170,
+      "compiled_bytes": 170,
+      "immutable_ranges": []
+    }
+  },
+  "runs": [
+    {
+      "run": 1,
+      "local_registry": "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512",
+      "local_implementation": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+      "roles": {
+        "owner": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+        "auditor": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+        "user": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+        "observer": "0x90F79bf6EB2c4f870365E785982E1f101E93b906",
+        "invitee": "0x15d34AAf54267DB7D7c367839AAf71A00a2C6A65",
+        "third": "0x9965507D1a55bcC2695C58ba16FB37d819B0A4dc"
+      },
+      "results": {
+        "first_auditor_active": true,
+        "observer_inactive": true,
+        "ordinary_registration": true,
+        "public_ciphertexts_match": true,
+        "short_view_public_key_rejected": "InvalidPkViewLength",
+        "short_audit_capsule_rejected": "InvalidMlKemAuditCtLength",
+        "short_audit_envelope_rejected": "InvalidAesAuditCtLength",
+        "observer_add_rejected": "NotAuditor",
+        "owner_add_rejected": "NotAuditor",
+        "authorized_add": true,
+        "pending_not_active": true,
+        "pending_add_rejected": "NotAuditor",
+        "uninvited_personal_key_rejected": "NotAdded",
+        "pending_personal_key": true,
+        "observer_grant_rejected": "NotAuditor",
+        "short_grant_rejected": "InvalidMlKemAuditCtLength",
+        "auditor_grant": true,
+        "new_auditor_active": true,
+        "public_encrypted_copy": true,
+        "new_auditor_can_add": true,
+        "owner_close_import": true,
+        "import_after_close_rejected": "ImportNotOpen"
+      },
+      "passed": 22,
+      "total": 22
+    },
+    {
+      "run": 2,
+      "local_registry": "0x93C7a6D00849c44Ef3E92E95DCEFfccd447909Ae",
+      "local_implementation": "0xA7918D253764E42d60C3ce2010a34d5a1e7C1398",
+      "roles": {
+        "owner": "0x15d34AAf54267DB7D7c367839AAf71A00a2C6A65",
+        "auditor": "0x9965507D1a55bcC2695C58ba16FB37d819B0A4dc",
+        "user": "0x976EA74026E726554dB657fA54763abd0C3a0aa9",
+        "observer": "0x14dC79964da2C08b23698B3D3cc7Ca32193d9955",
+        "invitee": "0x23618e81E3f5cdF7f54C3d65f7FBc0aBf5B21E8f",
+        "third": "0xa0Ee7A142d267C1f36714E4a8F75612F20a79720"
+      },
+      "results": {
+        "first_auditor_active": true,
+        "observer_inactive": true,
+        "ordinary_registration": true,
+        "public_ciphertexts_match": true,
+        "short_view_public_key_rejected": "InvalidPkViewLength",
+        "short_audit_capsule_rejected": "InvalidMlKemAuditCtLength",
+        "short_audit_envelope_rejected": "InvalidAesAuditCtLength",
+        "observer_add_rejected": "NotAuditor",
+        "owner_add_rejected": "NotAuditor",
+        "authorized_add": true,
+        "pending_not_active": true,
+        "pending_add_rejected": "NotAuditor",
+        "uninvited_personal_key_rejected": "NotAdded",
+        "pending_personal_key": true,
+        "observer_grant_rejected": "NotAuditor",
+        "short_grant_rejected": "InvalidMlKemAuditCtLength",
+        "auditor_grant": true,
+        "new_auditor_active": true,
+        "public_encrypted_copy": true,
+        "new_auditor_can_add": true,
+        "owner_close_import": true,
+        "import_after_close_rejected": "ImportNotOpen"
+      },
+      "passed": 22,
+      "total": 22
+    },
+    {
+      "run": 3,
+      "local_registry": "0xcA8b49076D1A8039599e24979abf819af784c27a",
+      "local_implementation": "0x2B574555158337Cd46d47c2Ca57E4698A1f04e70",
+      "roles": {
+        "owner": "0x23618e81E3f5cdF7f54C3d65f7FBc0aBf5B21E8f",
+        "auditor": "0xa0Ee7A142d267C1f36714E4a8F75612F20a79720",
+        "user": "0xBcd4042DE499D14e55001CcbB24a551F3b954096",
+        "observer": "0x71bE63f3384f5fb98995898A86B02Fb2426c5788",
+        "invitee": "0xFABB0ac9d68B0B445fB7357272Ff202C5651694a",
+        "third": "0x1CBd3b2770909D4e10f157cABC84C7264073C9Ec"
+      },
+      "results": {
+        "first_auditor_active": true,
+        "observer_inactive": true,
+        "ordinary_registration": true,
+        "public_ciphertexts_match": true,
+        "short_view_public_key_rejected": "InvalidPkViewLength",
+        "short_audit_capsule_rejected": "InvalidMlKemAuditCtLength",
+        "short_audit_envelope_rejected": "InvalidAesAuditCtLength",
+        "observer_add_rejected": "NotAuditor",
+        "owner_add_rejected": "NotAuditor",
+        "authorized_add": true,
+        "pending_not_active": true,
+        "pending_add_rejected": "NotAuditor",
+        "uninvited_personal_key_rejected": "NotAdded",
+        "pending_personal_key": true,
+        "observer_grant_rejected": "NotAuditor",
+        "short_grant_rejected": "InvalidMlKemAuditCtLength",
+        "auditor_grant": true,
+        "new_auditor_active": true,
+        "public_encrypted_copy": true,
+        "new_auditor_can_add": true,
+        "owner_close_import": true,
+        "import_after_close_rejected": "ImportNotOpen"
+      },
+      "passed": 22,
+      "total": 22
+    }
+  ],
+  "total_passed": 66,
+  "total_checks": 66
+}

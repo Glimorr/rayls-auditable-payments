@@ -1,0 +1,19 @@
+{
+  "created_utc": "2026-12-09T09:32:12.295695+00:00",
+  "scope": "Local cryptographic component reproduction with freshly generated test keys, NOT Rayls wallet integration, production proof, or live auditor access.",
+  "scheme": "ML-KEM-768 encapsulation; HKDF SHA-256, no salt, info enygma-audit-view-key-v1; AES-256-GCM with capsule as AAD; 12-byte nonce, 64-byte synthetic view secret, 16-byte tag. HKDF salt and serialization are local assumptions, not verified client compatibility.",
+  "runs": 3,
+  "samples_per_run": 8,
+  "unit": "independently generated synthetic 64-byte view secret and encapsulation; fresh auditor and unrelated observer key pairs each run",
+  "expected": {
+    "auditor_recovery": true,
+    "observer_wrong_key_rejected": true,
+    "tampered_ciphertext_rejected": true,
+    "tampered_aad_rejected": true,
+    "mismatched_capsule_rejected": true,
+    "plaintext_positive_control": true,
+    "capsule_bytes": 1088,
+    "envelope_bytes": 92
+  },
+  "limitations": "No real user data, no testnet spending, no deployed key access, no proof of payment privacy or correctness of deployed wallet. Wrong-key AEAD rejection is a component check, not proof of cryptographic security."
+}

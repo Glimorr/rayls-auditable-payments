@@ -1,0 +1,14 @@
+file,width,height,fps,source_frames,duration_seconds,sample_fps,missed_ticks,sha256,evidence_class
+recordings/explorer-repeat-public-23.mp4,2560,1440,60,543,9.05,60.081315995179786,0,875ad5919643d1550142ad72b3eb30b8c21e4f20530a52fbd62b41b697e3a728,Fresh explorer / existing public receipt or contract
+recordings/explorer-repeat-shielded-23-a.mp4,2560,1440,60,424,7.066667,60.11539006722409,0,07f8b750fc06929583a225a7e55c7cfb41347eef5ac347390b263a2363ab8cf1,Fresh explorer / existing public receipt or contract
+recordings/explorer-repeat-shielded-23-b.mp4,2560,1440,60,424,7.066667,60.059619795958966,0,1b540bbe6989b787ef09b3c4d79e770e2eb6edbbe1501090336329117c20f5ab,Fresh explorer / existing public receipt or contract
+recordings/explorer-repeat-shielded-41.mp4,2560,1440,60,422,7.033333,60.10551288360941,0,2055a8332781289047a2932b9d320046e0ba45a0534151ac219c5303000d97f9,Fresh explorer / existing public receipt or contract
+recordings/terminal-fresh.mp4,2560,1440,60,864,14.4,60.029032967367016,0,fb8aed29f13edd5c99429cb35ea28ab8e25c59e8080ca2e736f8021203de479a,Fresh official RPC/explorer verification; existing receipts
+recordings/terminal-integrated.mp4,2560,1440,60,263,4.383333,60.092934833834285,0,f01a1dd51bcbc2335e17bbe257ed5bd9908da0313d9dbcdf4576d985639bbf8a,Saved local integration verification
+recordings/terminal-integration-live-local.mp4,2560,1440,60,1656,27.6,60.0150409289432,0,863ef348c29bd2b6c836c4e5913c525689c028be65a7ddb4815af4048beb3440,Fresh local synthetic integration reproduction during recording
+recordings/terminal-package.mp4,2560,1440,60,369,6.15,60.077797109938565,0,2b176988df75d7c3599ed0e485b5760a4d96bd8587f7bd44b1ca6bc9e43f6dbc,Saved package integrity
+recordings/terminal-proof-live-local.mp4,2560,1440,60,856,14.266667,60.032164420629364,0,ccb8c0ad7807664c4cfd0fefea17ba69e29c3eb52ca6e0f2ce8d526afeea5875,Fresh local synthetic proof generation and verification during recording
+recordings/terminal-proof-replay.mp4,2560,1440,60,297,4.95,60.14671902911062,0,71370f772168ad5bd1f9f6a1b84c3d5a2bcbc66f82523851d307d2ed32e8fdc8,Actual local verifier replay of saved synthetic proof
+recordings/terminal-proof.mp4,2560,1440,60,261,4.35,60.10194471520396,0,f2522487d5715f1979593990973328089c6221f4f57f8fad08a46bd13a595722,Saved local proof session verification
+recordings/terminal-raw.mp4,2560,1440,60,294,4.9,60.08620767545552,0,97d65ef70a6d37dad62e93605ba0d1331b458df6c8c0c7af379626df94ccdf00,Archived raw response replay
+recordings/verifier-transfer2in.mp4,2560,1440,60,310,5.166667,60.08175735379025,0,bd9cd4471fcf6bb5d5960f67d4c79eea4fae517f748b5a336f98a7eed9a329da,Fresh explorer / existing public receipt or contract

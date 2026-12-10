@@ -1,0 +1,176 @@
+
+========================================================================
+SAVED EXPLORER EVIDENCE | offline recomputation
+========================================================================
+24 / 24 receipt/log file hashes matched.
+
+========================================================================
+MATCHED PAYMENT VISIBILITY | exact-field check
+========================================================================
+Known ground truth: same controlled account pair, test RLS.
+CASE                 AMOUNT       CALLDATA A/B/N     LOGS A/B/N
+public-control          17 RLS     YES / YES / YES      YES / YES / YES
+shielded-17-1           17 RLS     NO  / NO  / NO       NO  / NO  / NO 
+shielded-31             31 RLS     NO  / NO  / NO       NO  / NO  / NO 
+shielded-17-2           17 RLS     NO  / NO  / NO       NO  / NO  / NO 
+A=sender, B=recipient, N=amount. Not a general inference test.
+
+========================================================================
+PAYMENT BOUNDARIES | saved explorer records
+========================================================================
+SHIELD-A | SUCCESS | block 27669455
+0x05008a48ec51b4ca3af1d09bdfb80f92f488ee5055137551dadfe4253b02e38f
+UTC: 2026-12-09T09:49:48.000000Z | logs: 12
+Block hash: 0x7bf45302d4e637041e2c686af9f7b7dfa406a632c23d277c7528c048f4b0454c
+Public event: Transfer | amount: 1194.5 test RLS
+from: 0x61fbc74bf2e573f1be03bbda4da8d3efbe7fcd3d
+to: 0x9c5ad5e5ea5b5910e7fd1e1cc7b70ce0e4bf06c2
+UNSHIELD-A | SUCCESS | block 27672885
+0xbf045cd22cfce2a8ed06bee91638630c0ae2aa241112facc941b454627df53f4
+UTC: 2026-12-09T10:21:11.000000Z | logs: 13
+Block hash: 0xfa0cfb6b4fe8c58add528f309146af77fa2f8a28cc7000b4cafd8a9599ab3fe5
+Public event: PartialWithdrawal | amount: 11 test RLS
+recipient: 0x61fbc74bf2e573f1be03bbda4da8d3efbe7fcd3d
+Funding and withdrawal are visible; not a claim of full privacy.
+
+========================================================================
+REGISTRATION | saved decoded event evidence
+========================================================================
+REGISTRATION | SUCCESS | block 27669306
+0xbec6106b8b9db546c81afe59f1d942834937e6d7464e555cd32d49134dde05a9
+UTC: 2026-12-09T09:48:05.000000Z | logs: 10
+Block hash: 0x796dd394d7bb4896b7e5e352f6c9de2616edd974d85becc5b6a291439299134b
+View public key 1184 B | audit capsule 1088 B | envelope 92 B
+REGISTRATION-B | SUCCESS | block 27669570
+0xf2ed41d504f010de98921a5e14531004098f48c7eff14aa88acd8796f186c56b
+UTC: 2026-12-09T09:50:52.000000Z | logs: 10
+Block hash: 0x9e8dfa2d537881681f6ec50e74faa5a6a12dde74a4fcf6ef0ae1931f74cf4d40
+View public key 1184 B | audit capsule 1088 B | envelope 92 B
+Encrypted audit fields are public. No live decryption was performed.
+
+========================================================================
+RECIPIENT RECONCILIATION | saved wallet observations
+========================================================================
+Before payments | 2026-12-09T09:51:01 UTC
+  Public: 2389.0085 | Shielded: 0 test RLS
+Public control received | 2026-12-09T10:17:19 UTC
+  Public: 2406.0085 | Shielded: 0 test RLS
+Shielded payment 1 | 2026-12-09T10:18:46 UTC
+  Public: 2406.0085 | Shielded: 17 test RLS
+Shielded payment 2 | 2026-12-09T10:19:18 UTC
+  Public: 2406.0085 | Shielded: 48 test RLS
+Shielded payment 3 | 2026-12-09T10:20:24 UTC
+  Public: 2406.0085 | Shielded: 65 test RLS
+Saved wallet observations, not fresh private balance queries.
+
+========================================================================
+LOCAL REGISTRY AUTHORIZATION | saved test results
+========================================================================
+results.json | compiler 0.8.28+commit.7893614a.Emscripten.clang | chain 31337
+ Deployment 1 : 22 / 22
+ Deployment 2 : 22 / 22
+ Deployment 3 : 22 / 22
+  registry 15168 bytes | immutable masks: 7
+  proxy 170 bytes | immutable masks: 0
+portable-repeat-results.json | compiler 0.8.28+commit.7893614a.Emscripten.clang | chain 31337
+ Deployment 1 : 22 / 22
+ Deployment 2 : 22 / 22
+ Deployment 3 : 22 / 22
+  registry 15168 bytes | immutable masks: 7
+  proxy 170 bytes | immutable masks: 0
+public-clone-results.json | compiler 0.8.28+commit.7893614a.Emscripten.clang | chain 31337
+ Deployment 1 : 22 / 22
+ Deployment 2 : 22 / 22
+ Deployment 3 : 22 / 22
+  registry 15168 bytes | immutable masks: 7
+  proxy 170 bytes | immutable masks: 0
+TOTAL 198 checks across 9 local deployments.
+Synthetic field buffers; no live auditor membership/decryption.
+
+========================================================================
+LOCAL ESCROW MODEL | saved test results
+========================================================================
+auditor_recovery                    24/24
+observer_wrong_key_rejected         24/24
+tampered_ciphertext_rejected        24/24
+tampered_aad_rejected               24/24
+mismatched_capsule_rejected         24/24
+plaintext_positive_control          24/24
+capsule_bytes                       24/24
+envelope_bytes                      24/24
+TOTAL 192 checks, 24 synthetic secrets; 3 sessions.
+Local HKDF and serialization assumptions; not wallet interoperability.
+
+========================================================================
+NATIVE WALLET CRYPTO | saved offline experiment results
+========================================================================
+Node.js | 24 synthetic payment notes
+  audit_seed_matches               24/24
+  recipient_note_matches           24/24
+  auditor_note_matches             24/24
+  outsider_escrow_rejected         24/24
+  outsider_note_rejected           24/24
+  tampered_escrow_rejected         24/24
+  tampered_note_rejected           24/24
+  commitment_matches               24/24
+  audit_lengths_match              24/24
+  note_lengths_match               24/24
+Offline Chromium | 24 synthetic payment notes
+  audit_seed_matches               24/24
+  recipient_note_matches           24/24
+  auditor_note_matches             24/24
+  outsider_escrow_rejected         24/24
+  outsider_note_rejected           24/24
+  tampered_escrow_rejected         24/24
+  tampered_note_rejected           24/24
+  commitment_matches               24/24
+  audit_lengths_match              24/24
+  note_lengths_match               24/24
+TOTAL 480 checks across 48 synthetic notes, two runtimes.
+Native crypto component, not live auditor decryption or spend proof.
+
+========================================================================
+SAVED RAW NODE RESPONSES | offline replay
+========================================================================
+faucet-rls-a | block 27669289 | MATCH
+faucet-rls-b | block 27669533 | MATCH
+faucet-usdr-a | block 27669289 | MATCH
+faucet-usdr-b | block 27669533 | MATCH
+public-control | block 27672454 | MATCH
+registration | block 27669306 | MATCH
+registration-b | block 27669570 | MATCH
+shield-a | block 27669455 | MATCH
+shielded-17-1 | block 27672557 | MATCH
+shielded-17-2 | block 27672742 | MATCH
+shielded-31 | block 27672676 | MATCH
+unshield-a | block 27672885 | MATCH
+Registry snapshot block: 27693409 0x51700a0ac25672c5b57e71d5aef360c659369605f5cc4d815aa961e0fc4afc49
+Saved registry role counts: 7 listed, 4 active
+52 raw response hashes verified; 12 receipts replayed.
+Offline replay, not a fresh network query.
+
+========================================================================
+HISTORICAL DIRECT VAULT SAMPLE | saved summary
+========================================================================
+Unique transactions: 91
+Period: 2026-10-30 to 2026-11-26
+ ok 1367 : 1
+depositV2 ok 1508 : 1
+transferV2 error 4804 : 1
+transferV2 ok 3428 : 3
+transferV2 ok 4804 : 85
+Not a census or labeled amounts. Direct-vault vs outer relay differs.
+
+========================================================================
+SAVED PACKAGE INTEGRITY | read-only SHA-256
+========================================================================
+149 / 149 public package files matched.
+Integrity is not independent chain authentication or timestamp proof.
+
+========================================================================
+CHECKER SENSITIVITY | in-memory fixtures only
+========================================================================
+4/4 checker sensitivity cases passed. No evidence files changed.
+These are verifier tests, not protocol attack resistance.
+
+PASS | SUMMARY | 2026-12-09T16:50:20+00:00

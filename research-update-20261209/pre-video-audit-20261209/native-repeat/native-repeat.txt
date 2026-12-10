@@ -1,0 +1,12 @@
+Native WASM 6e43fe4411940014c76f0414b7d69f8b025480e618f1d6b6127a0d7777f9cb46 samples 24 totals {
+  audit_seed_matches: 24,
+  recipient_note_matches: 24,
+  auditor_note_matches: 24,
+  outsider_escrow_rejected: 24,
+  outsider_note_rejected: 24,
+  tampered_escrow_rejected: 24,
+  tampered_note_rejected: 24,
+  commitment_matches: 24,
+  audit_lengths_match: 24,
+  note_lengths_match: 24
+} lengths [ 1088, 92, 1088, 108 ]

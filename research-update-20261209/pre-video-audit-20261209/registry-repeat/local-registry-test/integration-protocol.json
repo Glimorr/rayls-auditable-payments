@@ -1,0 +1,34 @@
+{
+  "scope": "Controlled integration of the explorer-source-matched local UserRegistry proxy and the hash-pinned official Enygma Public wallet WASM. Own fresh synthetic keys; locally mined registry transactions only. Synthetic note creation/decryption; no vault payment proof, live auditor keys, or deployed live audit records.",
+  "deployments": 3,
+  "accountsPerDeployment": 2,
+  "notesPerAccount": 2,
+  "amounts": [
+    "17",
+    "31"
+  ],
+  "expected": [
+    "bytecode_match",
+    "initial_auditor_active",
+    "outsider_not_auditor",
+    "authorized_invite_pending",
+    "pending_personal_key_recorded",
+    "unauthorized_handover_rejected",
+    "authorized_handover_active",
+    "recovered_deployment_key_matches",
+    "registered",
+    "public_registry_ciphertext_matches",
+    "initial_auditor_recovered_view_key",
+    "second_auditor_recovered_view_key",
+    "outsider_escrow_rejected",
+    "wrong_deployment_escrow_rejected",
+    "recipient_note_matches",
+    "initial_auditor_note_matches",
+    "second_auditor_note_matches",
+    "outsider_note_rejected",
+    "tampered_note_rejected",
+    "recomputed_commitment_matches"
+  ],
+  "falsifier": "Any failed expected check, compile bytecode mismatch, or unexpected result. Preserve errors. Do not infer spending-proof rejection or production behavior.",
+  "createdBy": "pre-video audit, before execution"
+}

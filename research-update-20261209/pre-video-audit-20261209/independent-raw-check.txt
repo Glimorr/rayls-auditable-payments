@@ -1,0 +1,77 @@
+12 unique successful receipts, block membership and log provenance verified.
+public-control calldata [True, True, True] raw logs [True, True, True]
+shielded-17-1 calldata [False, False, False] raw logs [False, False, False]
+shielded-31 calldata [False, False, False] raw logs [False, False, False]
+shielded-17-2 calldata [False, False, False] raw logs [False, False, False]
+Exact RLS Transfer positive control verified; 1 matched event.
+Two raw-scan fixtures passed. Not protocol resistance.
+{
+  "source_commit": "5d873893e043b515d8cc0471e83374029befe6ca",
+  "utc": "2026-12-09T16:52:23.518389+00:00",
+  "unique_receipts": 12,
+  "raw_response_hashes": 52,
+  "cases": [
+    {
+      "case": "public-control",
+      "tx": "0x4d0536c55a8469ad0ef472a74345f298187d9e7c5710df75d04b1080e9220d27",
+      "amount": "17",
+      "calldata": [
+        true,
+        true,
+        true
+      ],
+      "raw_log_topics_data": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": "shielded-17-1",
+      "tx": "0x2b21f40097fd9a7a3a7b08f2b8b0479e7ab0d8859494ceb305ee30bbb8cd526c",
+      "amount": "17",
+      "calldata": [
+        false,
+        false,
+        false
+      ],
+      "raw_log_topics_data": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "case": "shielded-31",
+      "tx": "0x5e6fe10fc44c7aed9b7654e34a1419b94fb7928e06a6c73650c937d3d862b3f9",
+      "amount": "31",
+      "calldata": [
+        false,
+        false,
+        false
+      ],
+      "raw_log_topics_data": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "case": "shielded-17-2",
+      "tx": "0x4a7fb6ed537bcd6a6b729ff22e968227201bc4cfbda94bc3d161a7feebd2f509",
+      "amount": "17",
+      "calldata": [
+        false,
+        false,
+        false
+      ],
+      "raw_log_topics_data": [
+        false,
+        false,
+        false
+      ]
+    }
+  ],
+  "erc20_control_events": 1,
+  "scope": "Saved RPC raw replay; independent script, same host; no fresh chain calls or inference guarantee."
+}

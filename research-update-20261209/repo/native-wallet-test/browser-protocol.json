@@ -1,0 +1,38 @@
+{
+  "created_utc": "2026-12-09T13:31:31.907850+00:00",
+  "scope": "Independent fresh-key repetition of the same native wallet crypto component in offline Chromium, rather than Node. No real account keys, network, transactions or proof generation.",
+  "wasm_url": "https://enygma-testnet.rayls.com/assets/crypto-DMoo9bIP.wasm",
+  "wasm_sha256": "6e43fe4411940014c76f0414b7d69f8b025480e618f1d6b6127a0d7777f9cb46",
+  "bundle_url": "https://enygma-testnet.rayls.com/assets/index-C4DKo1OO.js",
+  "bundle_sha256": "167bafc3d8e6e8666ec771e25c3e9d1d35ce2dfe8a3e3bd5c10afca600d2cdd2",
+  "sessions": 3,
+  "samples_per_session": 8,
+  "amounts": [
+    "17",
+    "31",
+    "17",
+    "0.25",
+    "0.5",
+    "100",
+    "1",
+    "42"
+  ],
+  "token_ids": [
+    1,
+    2
+  ],
+  "expected": [
+    "audit_seed_matches",
+    "recipient_note_matches",
+    "auditor_note_matches",
+    "outsider_escrow_rejected",
+    "outsider_note_rejected",
+    "tampered_escrow_rejected",
+    "tampered_note_rejected",
+    "commitment_matches",
+    "audit_lengths_match",
+    "note_lengths_match"
+  ],
+  "limits": "No live audit decryption, no payment proof or spending test; native component execution only; no keys or ciphertext data saved, only outcomes.",
+  "parent_protocol_sha256": "0589000be78648d323cfc2cc5f3637ec9986950a664dc689cc8b2932f8a705cd"
+}

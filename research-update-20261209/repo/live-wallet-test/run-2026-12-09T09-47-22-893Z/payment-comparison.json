@@ -1,0 +1,265 @@
+[
+  {
+    "case": "public-control",
+    "known_amount_rls": "17",
+    "hash": "0x4d0536c55a8469ad0ef472a74345f298187d9e7c5710df75d04b1080e9220d27",
+    "block": 27672454,
+    "timestamp": "2026-12-09T10:17:15.000000Z",
+    "status": "ok",
+    "outer_method": "relay",
+    "calldata_bytes": 4004,
+    "sender_literal_in_input": true,
+    "recipient_literal_in_input": true,
+    "amount_32byte_literal_in_input": true,
+    "sender_exact_decoded_log_value": true,
+    "recipient_exact_decoded_log_value": true,
+    "amount_exact_decoded_log_value": true,
+    "nullifiers": 1,
+    "commitments": 1,
+    "encrypted_notes": 1,
+    "ciphertext_lengths": [
+      [
+        "ciphertextI",
+        1088
+      ],
+      [
+        "ciphertextII",
+        108
+      ]
+    ],
+    "fee_settled_base_units": [
+      "89897843359818388196"
+    ],
+    "event_counts": {
+      "PriceUsed": 1,
+      "Approval": 2,
+      "Transfer": 4,
+      "Sent": 1,
+      "Relayed": 1,
+      "FeesPaid": 1,
+      "Nullifier": 1,
+      "Commitment": 1,
+      "EncryptedNote": 1,
+      "FeePaidOut": 1,
+      "FeeSettled": 1
+    }
+  },
+  {
+    "case": "shielded-17-1",
+    "known_amount_rls": "17",
+    "hash": "0x2b21f40097fd9a7a3a7b08f2b8b0479e7ab0d8859494ceb305ee30bbb8cd526c",
+    "block": 27672557,
+    "timestamp": "2026-12-09T10:18:12.000000Z",
+    "status": "ok",
+    "outer_method": "relay",
+    "calldata_bytes": 4324,
+    "sender_literal_in_input": false,
+    "recipient_literal_in_input": false,
+    "amount_32byte_literal_in_input": false,
+    "sender_exact_decoded_log_value": false,
+    "recipient_exact_decoded_log_value": false,
+    "amount_exact_decoded_log_value": false,
+    "nullifiers": 1,
+    "commitments": 2,
+    "encrypted_notes": 2,
+    "ciphertext_lengths": [
+      [
+        "ciphertextI",
+        1088
+      ],
+      [
+        "ciphertextII",
+        108
+      ],
+      [
+        "ciphertextI",
+        1088
+      ],
+      [
+        "ciphertextII",
+        108
+      ]
+    ],
+    "fee_settled_base_units": [
+      "80735590939672572327"
+    ],
+    "event_counts": {
+      "PriceUsed": 1,
+      "Nullifier": 1,
+      "Commitment": 2,
+      "EncryptedNote": 2,
+      "FeePaidOut": 1,
+      "Transfer": 3,
+      "FeeSettled": 1
+    }
+  },
+  {
+    "case": "shielded-31",
+    "known_amount_rls": "31",
+    "hash": "0x5e6fe10fc44c7aed9b7654e34a1419b94fb7928e06a6c73650c937d3d862b3f9",
+    "block": 27672676,
+    "timestamp": "2026-12-09T10:19:17.000000Z",
+    "status": "ok",
+    "outer_method": "relay",
+    "calldata_bytes": 4324,
+    "sender_literal_in_input": false,
+    "recipient_literal_in_input": false,
+    "amount_32byte_literal_in_input": false,
+    "sender_exact_decoded_log_value": false,
+    "recipient_exact_decoded_log_value": false,
+    "amount_exact_decoded_log_value": false,
+    "nullifiers": 1,
+    "commitments": 2,
+    "encrypted_notes": 2,
+    "ciphertext_lengths": [
+      [
+        "ciphertextI",
+        1088
+      ],
+      [
+        "ciphertextII",
+        108
+      ],
+      [
+        "ciphertextI",
+        1088
+      ],
+      [
+        "ciphertextII",
+        108
+      ]
+    ],
+    "fee_settled_base_units": [
+      "80735590939672572327"
+    ],
+    "event_counts": {
+      "PriceUsed": 1,
+      "Nullifier": 1,
+      "Commitment": 2,
+      "EncryptedNote": 2,
+      "FeePaidOut": 1,
+      "Transfer": 3,
+      "FeeSettled": 1
+    }
+  },
+  {
+    "case": "shielded-17-2",
+    "known_amount_rls": "17",
+    "hash": "0x4a7fb6ed537bcd6a6b729ff22e968227201bc4cfbda94bc3d161a7feebd2f509",
+    "block": 27672742,
+    "timestamp": "2026-12-09T10:19:53.000000Z",
+    "status": "ok",
+    "outer_method": "relay",
+    "calldata_bytes": 4324,
+    "sender_literal_in_input": false,
+    "recipient_literal_in_input": false,
+    "amount_32byte_literal_in_input": false,
+    "sender_exact_decoded_log_value": false,
+    "recipient_exact_decoded_log_value": false,
+    "amount_exact_decoded_log_value": false,
+    "nullifiers": 1,
+    "commitments": 2,
+    "encrypted_notes": 2,
+    "ciphertext_lengths": [
+      [
+        "ciphertextI",
+        1088
+      ],
+      [
+        "ciphertextII",
+        108
+      ],
+      [
+        "ciphertextI",
+        1088
+      ],
+      [
+        "ciphertextII",
+        108
+      ]
+    ],
+    "fee_settled_base_units": [
+      "80735590939672572327"
+    ],
+    "event_counts": {
+      "PriceUsed": 1,
+      "Nullifier": 1,
+      "Commitment": 2,
+      "EncryptedNote": 2,
+      "FeePaidOut": 1,
+      "Transfer": 3,
+      "FeeSettled": 1
+    }
+  },
+  {
+    "case": "shield-a",
+    "known_amount_rls": "1194.5",
+    "hash": "0x05008a48ec51b4ca3af1d09bdfb80f92f488ee5055137551dadfe4253b02e38f",
+    "block": 27669455,
+    "timestamp": "2026-12-09T09:49:48.000000Z",
+    "status": "ok",
+    "outer_method": "forward",
+    "calldata_bytes": 2660,
+    "sender_literal_in_input": true,
+    "recipient_literal_in_input": false,
+    "amount_32byte_literal_in_input": true,
+    "sender_exact_decoded_log_value": true,
+    "recipient_exact_decoded_log_value": false,
+    "amount_exact_decoded_log_value": true,
+    "nullifiers": 0,
+    "commitments": 1,
+    "encrypted_notes": 1,
+    "ciphertext_lengths": [
+      [
+        "ciphertextI",
+        1088
+      ],
+      [
+        "ciphertextII",
+        108
+      ]
+    ],
+    "fee_settled_base_units": [],
+    "event_counts": {
+      "PriceUsed": 1,
+      "Approval": 2,
+      "Transfer": 5,
+      "Commitment": 1,
+      "EncryptedNote": 1,
+      "Relayed": 1,
+      "FeesPaid": 1
+    }
+  },
+  {
+    "case": "unshield-a",
+    "known_amount_rls": "11",
+    "hash": "0xbf045cd22cfce2a8ed06bee91638630c0ae2aa241112facc941b454627df53f4",
+    "block": 27672885,
+    "timestamp": "2026-12-09T10:21:11.000000Z",
+    "status": "ok",
+    "outer_method": "forward",
+    "calldata_bytes": 2084,
+    "sender_literal_in_input": true,
+    "recipient_literal_in_input": false,
+    "amount_32byte_literal_in_input": true,
+    "sender_exact_decoded_log_value": true,
+    "recipient_exact_decoded_log_value": false,
+    "amount_exact_decoded_log_value": true,
+    "nullifiers": 1,
+    "commitments": 1,
+    "encrypted_notes": 0,
+    "ciphertext_lengths": [],
+    "fee_settled_base_units": [],
+    "event_counts": {
+      "PriceUsed": 1,
+      "Approval": 1,
+      "Transfer": 5,
+      "Nullifier": 1,
+      "Commitment": 1,
+      "PartialWithdrawal": 1,
+      "PaidOut": 1,
+      "Relayed": 1,
+      "FeesPaid": 1
+    }
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "utc": "2026-12-09T17:37:08.580197+00:00",
+  "chain_id": 7295799,
+  "checks": [
+    {
+      "source": "https://chainid.network/chains.json",
+      "result": []
+    },
+    {
+      "source": "https://chainlist.org/rpcs.json",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/Asterizm-Protocol/asterizm-contracts-evm/master/.env.example",
+      "result": [
+        "NETWORK_HOST_RAYLS_TESTNET=https://testnet-rpc.rayls.com",
+        "NETWORK_ID_RAYLS_TESTNET=7295799"
+      ]
+    }
+  ],
+  "conclusion": "No independent public operator confirmed by these bounded checks; do not claim exhaustive proof of nonexistence."
+}

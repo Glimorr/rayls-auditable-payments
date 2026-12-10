@@ -1,0 +1,13 @@
+{
+  "utc": "2026-12-09T18:04:38.550470+00:00",
+  "clips": 13,
+  "source_frames": 6983,
+  "duration_seconds": 116.383334,
+  "width": 2560,
+  "height": 1440,
+  "fps": 60,
+  "missed_ticks": 0,
+  "all_encoded_checks_passed": true,
+  "visual_review": "Decoded start/end frames extracted; inspect representative browser and terminal frames before final editing. Original live trial screenshot limitations retained.",
+  "scope": "Native framebuffer samples, no interpolation. Fresh receipt checks read existing transactions. On-camera local reproduction uses synthetic keys; additional runs are separate from frozen research totals."
+}

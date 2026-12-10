@@ -1,0 +1,602 @@
+{
+  "started": "2026-12-09T13:31:32.243Z",
+  "ended": "2026-12-09T13:31:33.977Z",
+  "browser": "159.0.8154.6",
+  "offline": true,
+  "wasm_sha256": "6e43fe4411940014c76f0414b7d69f8b025480e618f1d6b6127a0d7777f9cb46",
+  "bundle_sha256": "167bafc3d8e6e8666ec771e25c3e9d1d35ce2dfe8a3e3bd5c10afca600d2cdd2",
+  "protocol_sha256": "fe669df7b456568cbc4a7d0f04aa08426408e25a56a3ff557e042753764159f7",
+  "runner_sha256": "61f58f00ed8d7a5db5820e3c9188b731c431d0b78939444bc93ace0170393d2a",
+  "runtime_sha256": "ce1fc701aa8eeeb18b04582af9ed9bcea1f07ec4b30c0d2c096b08532cc88def",
+  "rows": [
+    {
+      "session": 1,
+      "sample": 1,
+      "amount": "17",
+      "synthetic_token_id": "1",
+      "checks": {
+        "audit_seed_matches": true,
+        "recipient_note_matches": true,
+        "auditor_note_matches": true,
+        "outsider_escrow_rejected": true,
+        "outsider_note_rejected": true,
+        "tampered_escrow_rejected": true,
+        "tampered_note_rejected": true,
+        "commitment_matches": true,
+        "audit_lengths_match": true,
+        "note_lengths_match": true
+      },
+      "observed_lengths": [
+        1088,
+        92,
+        1088,
+        108
+      ]
+    },
+    {
+      "session": 1,
+      "sample": 2,
+      "amount": "31",
+      "synthetic_token_id": "2",
+      "checks": {
+        "audit_seed_matches": true,
+        "recipient_note_matches": true,
+        "auditor_note_matches": true,
+        "outsider_escrow_rejected": true,
+        "outsider_note_rejected": true,
+        "tampered_escrow_rejected": true,
+        "tampered_note_rejected": true,
+        "commitment_matches": true,
+        "audit_lengths_match": true,
+        "note_lengths_match": true
+      },
+      "observed_lengths": [
+        1088,
+        92,
+        1088,
+        108
+      ]
+    },
+    {
+      "session": 1,
+      "sample": 3,
+      "amount": "17",
+      "synthetic_token_id": "1",
+      "checks": {
+        "audit_seed_matches": true,
+        "recipient_note_matches": true,
+        "auditor_note_matches": true,
+        "outsider_escrow_rejected": true,
+        "outsider_note_rejected": true,
+        "tampered_escrow_rejected": true,
+        "tampered_note_rejected": true,
+        "commitment_matches": true,
+        "audit_lengths_match": true,
+        "note_lengths_match": true
+      },
+      "observed_lengths": [
+        1088,
+        92,
+        1088,
+        108
+      ]
+    },
+    {
+      "session": 1,
+      "sample": 4,
+      "amount": "0.25",
+      "synthetic_token_id": "2",
+      "checks": {
+        "audit_seed_matches": true,
+        "recipient_note_matches": true,
+        "auditor_note_matches": true,
+        "outsider_escrow_rejected": true,
+        "outsider_note_rejected": true,
+        "tampered_escrow_rejected": true,
+        "tampered_note_rejected": true,
+        "commitment_matches": true,
+        "audit_lengths_match": true,
+        "note_lengths_match": true
+      },
+      "observed_lengths": [
+        1088,
+        92,
+        1088,
+        108
+      ]
+    },
+    {
+      "session": 1,
+      "sample": 5,
+      "amount": "0.5",
+      "synthetic_token_id": "1",
+      "checks": {
+        "audit_seed_matches": true,
+        "recipient_note_matches": true,
+        "auditor_note_matches": true,
+        "outsider_escrow_rejected": true,
+        "outsider_note_rejected": true,
+        "tampered_escrow_rejected": true,
+        "tampered_note_rejected": true,
+        "commitment_matches": true,
+        "audit_lengths_match": true,
+        "note_lengths_match": true
+      },
+      "observed_lengths": [
+        1088,
+        92,
+        1088,
+        108
+      ]
+    },
+    {
+      "session": 1,
+      "sample": 6,
+      "amount": "100",
+      "synthetic_token_id": "2",
+      "checks": {
+        "audit_seed_matches": true,
+        "recipient_note_matches": true,
+        "auditor_note_matches": true,
+        "outsider_escrow_rejected": true,
+        "outsider_note_rejected": true,
+        "tampered_escrow_rejected": true,
+        "tampered_note_rejected": true,
+        "commitment_matches": true,
+        "audit_lengths_match": true,
+        "note_lengths_match": true
+      },
+      "observed_lengths": [
+        1088,
+        92,
+        1088,
+        108
+      ]
+    },
+    {
+      "session": 1,
+      "sample": 7,
+      "amount": "1",
+      "synthetic_token_id": "1",
+      "checks": {
+        "audit_seed_matches": true,
+        "recipient_note_matches": true,
+        "auditor_note_matches": true,
+        "outsider_escrow_rejected": true,
+        "outsider_note_rejected": true,
+        "tampered_escrow_rejected": true,
+        "tampered_note_rejected": true,
+        "commitment_matches": true,
+        "audit_lengths_match": true,
+        "note_lengths_match": true
+      },
+      "observed_lengths": [
+        1088,
+        92,
+        1088,
+        108
+      ]
+    },
+    {
+      "session": 1,
+      "sample": 8,
+      "amount": "42",
+      "synthetic_token_id": "2",
+      "checks": {
+        "audit_seed_matches": true,
+        "recipient_note_matches": true,
+        "auditor_note_matches": true,
+        "outsider_escrow_rejected": true,
+        "outsider_note_rejected": true,
+        "tampered_escrow_rejected": true,
+        "tampered_note_rejected": true,
+        "commitment_matches": true,
+        "audit_lengths_match": true,
+        "note_lengths_match": true
+      },
+      "observed_lengths": [
+        1088,
+        92,
+        1088,
+        108
+      ]
+    },
+    {
+      "session": 2,
+      "sample": 1,
+      "amount": "17",
+      "synthetic_token_id": "1",
+      "checks": {
+        "audit_seed_matches": true,
+        "recipient_note_matches": true,
+        "auditor_note_matches": true,
+        "outsider_escrow_rejected": true,
+        "outsider_note_rejected": true,
+        "tampered_escrow_rejected": true,
+        "tampered_note_rejected": true,
+        "commitment_matches": true,
+        "audit_lengths_match": true,
+        "note_lengths_match": true
+      },
+      "observed_lengths": [
+        1088,
+        92,
+        1088,
+        108
+      ]
+    },
+    {
+      "session": 2,
+      "sample": 2,
+      "amount": "31",
+      "synthetic_token_id": "2",
+      "checks": {
+        "audit_seed_matches": true,
+        "recipient_note_matches": true,
+        "auditor_note_matches": true,
+        "outsider_escrow_rejected": true,
+        "outsider_note_rejected": true,
+        "tampered_escrow_rejected": true,
+        "tampered_note_rejected": true,
+        "commitment_matches": true,
+        "audit_lengths_match": true,
+        "note_lengths_match": true
+      },
+      "observed_lengths": [
+        1088,
+        92,
+        1088,
+        108
+      ]
+    },
+    {
+      "session": 2,
+      "sample": 3,
+      "amount": "17",
+      "synthetic_token_id": "1",
+      "checks": {
+        "audit_seed_matches": true,
+        "recipient_note_matches": true,
+        "auditor_note_matches": true,
+        "outsider_escrow_rejected": true,
+        "outsider_note_rejected": true,
+        "tampered_escrow_rejected": true,
+        "tampered_note_rejected": true,
+        "commitment_matches": true,
+        "audit_lengths_match": true,
+        "note_lengths_match": true
+      },
+      "observed_lengths": [
+        1088,
+        92,
+        1088,
+        108
+      ]
+    },
+    {
+      "session": 2,
+      "sample": 4,
+      "amount": "0.25",
+      "synthetic_token_id": "2",
+      "checks": {
+        "audit_seed_matches": true,
+        "recipient_note_matches": true,
+        "auditor_note_matches": true,
+        "outsider_escrow_rejected": true,
+        "outsider_note_rejected": true,
+        "tampered_escrow_rejected": true,
+        "tampered_note_rejected": true,
+        "commitment_matches": true,
+        "audit_lengths_match": true,
+        "note_lengths_match": true
+      },
+      "observed_lengths": [
+        1088,
+        92,
+        1088,
+        108
+      ]
+    },
+    {
+      "session": 2,
+      "sample": 5,
+      "amount": "0.5",
+      "synthetic_token_id": "1",
+      "checks": {
+        "audit_seed_matches": true,
+        "recipient_note_matches": true,
+        "auditor_note_matches": true,
+        "outsider_escrow_rejected": true,
+        "outsider_note_rejected": true,
+        "tampered_escrow_rejected": true,
+        "tampered_note_rejected": true,
+        "commitment_matches": true,
+        "audit_lengths_match": true,
+        "note_lengths_match": true
+      },
+      "observed_lengths": [
+        1088,
+        92,
+        1088,
+        108
+      ]
+    },
+    {
+      "session": 2,
+      "sample": 6,
+      "amount": "100",
+      "synthetic_token_id": "2",
+      "checks": {
+        "audit_seed_matches": true,
+        "recipient_note_matches": true,
+        "auditor_note_matches": true,
+        "outsider_escrow_rejected": true,
+        "outsider_note_rejected": true,
+        "tampered_escrow_rejected": true,
+        "tampered_note_rejected": true,
+        "commitment_matches": true,
+        "audit_lengths_match": true,
+        "note_lengths_match": true
+      },
+      "observed_lengths": [
+        1088,
+        92,
+        1088,
+        108
+      ]
+    },
+    {
+      "session": 2,
+      "sample": 7,
+      "amount": "1",
+      "synthetic_token_id": "1",
+      "checks": {
+        "audit_seed_matches": true,
+        "recipient_note_matches": true,
+        "auditor_note_matches": true,
+        "outsider_escrow_rejected": true,
+        "outsider_note_rejected": true,
+        "tampered_escrow_rejected": true,
+        "tampered_note_rejected": true,
+        "commitment_matches": true,
+        "audit_lengths_match": true,
+        "note_lengths_match": true
+      },
+      "observed_lengths": [
+        1088,
+        92,
+        1088,
+        108
+      ]
+    },
+    {
+      "session": 2,
+      "sample": 8,
+      "amount": "42",
+      "synthetic_token_id": "2",
+      "checks": {
+        "audit_seed_matches": true,
+        "recipient_note_matches": true,
+        "auditor_note_matches": true,
+        "outsider_escrow_rejected": true,
+        "outsider_note_rejected": true,
+        "tampered_escrow_rejected": true,
+        "tampered_note_rejected": true,
+        "commitment_matches": true,
+        "audit_lengths_match": true,
+        "note_lengths_match": true
+      },
+      "observed_lengths": [
+        1088,
+        92,
+        1088,
+        108
+      ]
+    },
+    {
+      "session": 3,
+      "sample": 1,
+      "amount": "17",
+      "synthetic_token_id": "1",
+      "checks": {
+        "audit_seed_matches": true,
+        "recipient_note_matches": true,
+        "auditor_note_matches": true,
+        "outsider_escrow_rejected": true,
+        "outsider_note_rejected": true,
+        "tampered_escrow_rejected": true,
+        "tampered_note_rejected": true,
+        "commitment_matches": true,
+        "audit_lengths_match": true,
+        "note_lengths_match": true
+      },
+      "observed_lengths": [
+        1088,
+        92,
+        1088,
+        108
+      ]
+    },
+    {
+      "session": 3,
+      "sample": 2,
+      "amount": "31",
+      "synthetic_token_id": "2",
+      "checks": {
+        "audit_seed_matches": true,
+        "recipient_note_matches": true,
+        "auditor_note_matches": true,
+        "outsider_escrow_rejected": true,
+        "outsider_note_rejected": true,
+        "tampered_escrow_rejected": true,
+        "tampered_note_rejected": true,
+        "commitment_matches": true,
+        "audit_lengths_match": true,
+        "note_lengths_match": true
+      },
+      "observed_lengths": [
+        1088,
+        92,
+        1088,
+        108
+      ]
+    },
+    {
+      "session": 3,
+      "sample": 3,
+      "amount": "17",
+      "synthetic_token_id": "1",
+      "checks": {
+        "audit_seed_matches": true,
+        "recipient_note_matches": true,
+        "auditor_note_matches": true,
+        "outsider_escrow_rejected": true,
+        "outsider_note_rejected": true,
+        "tampered_escrow_rejected": true,
+        "tampered_note_rejected": true,
+        "commitment_matches": true,
+        "audit_lengths_match": true,
+        "note_lengths_match": true
+      },
+      "observed_lengths": [
+        1088,
+        92,
+        1088,
+        108
+      ]
+    },
+    {
+      "session": 3,
+      "sample": 4,
+      "amount": "0.25",
+      "synthetic_token_id": "2",
+      "checks": {
+        "audit_seed_matches": true,
+        "recipient_note_matches": true,
+        "auditor_note_matches": true,
+        "outsider_escrow_rejected": true,
+        "outsider_note_rejected": true,
+        "tampered_escrow_rejected": true,
+        "tampered_note_rejected": true,
+        "commitment_matches": true,
+        "audit_lengths_match": true,
+        "note_lengths_match": true
+      },
+      "observed_lengths": [
+        1088,
+        92,
+        1088,
+        108
+      ]
+    },
+    {
+      "session": 3,
+      "sample": 5,
+      "amount": "0.5",
+      "synthetic_token_id": "1",
+      "checks": {
+        "audit_seed_matches": true,
+        "recipient_note_matches": true,
+        "auditor_note_matches": true,
+        "outsider_escrow_rejected": true,
+        "outsider_note_rejected": true,
+        "tampered_escrow_rejected": true,
+        "tampered_note_rejected": true,
+        "commitment_matches": true,
+        "audit_lengths_match": true,
+        "note_lengths_match": true
+      },
+      "observed_lengths": [
+        1088,
+        92,
+        1088,
+        108
+      ]
+    },
+    {
+      "session": 3,
+      "sample": 6,
+      "amount": "100",
+      "synthetic_token_id": "2",
+      "checks": {
+        "audit_seed_matches": true,
+        "recipient_note_matches": true,
+        "auditor_note_matches": true,
+        "outsider_escrow_rejected": true,
+        "outsider_note_rejected": true,
+        "tampered_escrow_rejected": true,
+        "tampered_note_rejected": true,
+        "commitment_matches": true,
+        "audit_lengths_match": true,
+        "note_lengths_match": true
+      },
+      "observed_lengths": [
+        1088,
+        92,
+        1088,
+        108
+      ]
+    },
+    {
+      "session": 3,
+      "sample": 7,
+      "amount": "1",
+      "synthetic_token_id": "1",
+      "checks": {
+        "audit_seed_matches": true,
+        "recipient_note_matches": true,
+        "auditor_note_matches": true,
+        "outsider_escrow_rejected": true,
+        "outsider_note_rejected": true,
+        "tampered_escrow_rejected": true,
+        "tampered_note_rejected": true,
+        "commitment_matches": true,
+        "audit_lengths_match": true,
+        "note_lengths_match": true
+      },
+      "observed_lengths": [
+        1088,
+        92,
+        1088,
+        108
+      ]
+    },
+    {
+      "session": 3,
+      "sample": 8,
+      "amount": "42",
+      "synthetic_token_id": "2",
+      "checks": {
+        "audit_seed_matches": true,
+        "recipient_note_matches": true,
+        "auditor_note_matches": true,
+        "outsider_escrow_rejected": true,
+        "outsider_note_rejected": true,
+        "tampered_escrow_rejected": true,
+        "tampered_note_rejected": true,
+        "commitment_matches": true,
+        "audit_lengths_match": true,
+        "note_lengths_match": true
+      },
+      "observed_lengths": [
+        1088,
+        92,
+        1088,
+        108
+      ]
+    }
+  ],
+  "totals": {
+    "audit_seed_matches": 24,
+    "recipient_note_matches": 24,
+    "auditor_note_matches": 24,
+    "outsider_escrow_rejected": 24,
+    "outsider_note_rejected": 24,
+    "tampered_escrow_rejected": 24,
+    "tampered_note_rejected": 24,
+    "commitment_matches": 24,
+    "audit_lengths_match": 24,
+    "note_lengths_match": 24
+  },
+  "scope": "Independent fresh-key repetition of the same native wallet crypto component in offline Chromium, rather than Node. No real account keys, network, transactions or proof generation."
+}

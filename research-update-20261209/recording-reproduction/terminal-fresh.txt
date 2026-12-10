@@ -1,0 +1,24 @@
+
+FRESH OFFICIAL NODE + EXPLORER | existing testnet receipts
+========================================================================================
+Checked UTC: 2026-12-09T18:01:09.765549+00:00 
+Independent interfaces, not independent node operators.
+Chain ID 7295799 | second controlled account pair
+
+ public-23 | 23 test RLS | block 27720779 
+ 0x667eb16120982df44f1671802061134dd43f3ceaa395e0de8953879d0620d249
+  RPC + explorer: MATCH | raw logs: 15 | calldata / logs: [True, True, True] [True, True, True]
+
+ shielded-23-a | 23 test RLS | block 27720809 
+ 0xec656c9cc7b79d8e490afec1986f8656bc1a19c2925c552d4f5289ebb0457021
+  RPC + explorer: MATCH | raw logs: 11 | calldata / logs: [False, False, False] [False, False, False]
+
+ shielded-23-b | 23 test RLS | block 27720861 
+ 0x284f00834479545c33888f41f09a94f01ef5c8cd245bf026c2096a3dff62fdd4
+  RPC + explorer: MATCH | raw logs: 11 | calldata / logs: [False, False, False] [False, False, False]
+
+ shielded-41 | 41 test RLS | block 27720836 
+ 0x635b5d0ac263beb1506cf53c72151f8c6abc027307fb141341ed85e218d5684b
+  RPC + explorer: MATCH | raw logs: 11 | calldata / logs: [False, False, False] [False, False, False]
+
+PASS | four fresh receipt comparisons. No new payment submitted.

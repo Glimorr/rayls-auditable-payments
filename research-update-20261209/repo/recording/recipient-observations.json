@@ -1,0 +1,47 @@
+[
+  {
+    "stage": "Before payments",
+    "at": "2026-12-09T09:51:01.791Z",
+    "public_rls": "2389.0085",
+    "shielded_rls": "0",
+    "screenshot": "screenshots/014-B-snap.png",
+    "screenshot_sha256": "cd3c6d448be6e869cc9ab44ce326141d19e3c5c20bc1998caf2daa48abbfe010",
+    "source_ui_sha256": "f0af3a9cc239e969cec0cfa122a04f3aa4b6db63d44f3235f958040baa4ad2b4"
+  },
+  {
+    "stage": "Public control received",
+    "at": "2026-12-09T10:17:19.545Z",
+    "public_rls": "2406.0085",
+    "shielded_rls": "0",
+    "screenshot": "screenshots/032-B-snap.png",
+    "screenshot_sha256": "7383e45477e4674da44018fc66082881905d72b79a537eeef36624046f2c4ebf",
+    "source_ui_sha256": "d9161dc277d5655161fb6c9d4d6b512bf5b1ae1b655e4cdbe50539297becfada"
+  },
+  {
+    "stage": "Shielded payment 1",
+    "at": "2026-12-09T10:18:46.756Z",
+    "public_rls": "2406.0085",
+    "shielded_rls": "17",
+    "screenshot": "screenshots/040-B-snap.png",
+    "screenshot_sha256": "1ffd9ae89b1f560140cf279eb35efa27d9822b7e841c103bf2c24d46d5a83eb1",
+    "source_ui_sha256": "128758a6643b3fb9d0031682f434751602b41c319ca9830c33325fb6227850b5"
+  },
+  {
+    "stage": "Shielded payment 2",
+    "at": "2026-12-09T10:19:18.810Z",
+    "public_rls": "2406.0085",
+    "shielded_rls": "48",
+    "screenshot": "screenshots/047-B-snap.png",
+    "screenshot_sha256": "4549718f4b962a785b3bd833bb3ebc2365a321dce6bd7e2143d5f1cc00e231b8",
+    "source_ui_sha256": "3c119198f1b607859f75981450b6b31cf31a46c8a8dc41456221378f6d0e2168"
+  },
+  {
+    "stage": "Shielded payment 3",
+    "at": "2026-12-09T10:20:24.999Z",
+    "public_rls": "2406.0085",
+    "shielded_rls": "65",
+    "screenshot": "screenshots/055-B-snap.png",
+    "screenshot_sha256": "0657acaeb38fca1b987e75823055ca4f64445cd03cce92d3219fb351ef707d25",
+    "source_ui_sha256": "78a9d7407c01df29cb373e4eea80c50a93e80c23d04ca4b26d32928e96b17725"
+  }
+]

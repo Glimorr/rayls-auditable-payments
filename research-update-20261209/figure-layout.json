@@ -1,0 +1,112 @@
+[
+  {
+    "id": "00-cover",
+    "title": "How can a company let auditors see its on-chain payments but hide them from competitors?",
+    "check": {
+      "w": 1920,
+      "h": 1080,
+      "overflows": []
+    },
+    "alt": "A controlled investigation of Rayls Enygma Public Independent research by Glimor · Testnet and local experiments · December 2026"
+  },
+  {
+    "id": "01-visibility",
+    "title": "Same payment. Different public evidence.",
+    "check": {
+      "w": 1920,
+      "h": 1080,
+      "overflows": []
+    },
+    "alt": "Two controlled account pairs, eight matched payment observations. Source: MATCHED-PAYMENTS.csv and original/new raw RPC replay. Exact sender, recipient and amount checks; not an inference or anonymity guarantee."
+  },
+  {
+    "id": "02-lifecycle",
+    "title": "Privacy has a public boundary.",
+    "check": {
+      "w": 1920,
+      "h": 1080,
+      "overflows": []
+    },
+    "alt": "Original A/B testnet lifecycle; actual test tokens only. Original controlled trial. Withdrawal was to sender’s own address, not from recipient’s 65 RLS."
+  },
+  {
+    "id": "03-recipient",
+    "title": "What the recipient wallet actually showed",
+    "check": {
+      "w": 1920,
+      "h": 1080,
+      "overflows": []
+    },
+    "alt": "Keep complete and incomplete observations separate. Source: original recipient screenshots and repeat raw replay report. Values in test RLS; second final balance not observed."
+  },
+  {
+    "id": "04-auditor",
+    "title": "Audit access is scoped to the deployment.",
+    "check": {
+      "w": 1920,
+      "h": 1080,
+      "overflows": []
+    },
+    "alt": "Documented design and locally reproduced key recovery. Rayls docs: Who sees what / How Enygma Public works. Local integration: 132/132 assertions. Rayls is testnet auditor; no live auditor decryption performed."
+  },
+  {
+    "id": "05-proof",
+    "title": "Reading a note is not a spending proof.",
+    "check": {
+      "w": 1920,
+      "h": 1080,
+      "overflows": []
+    },
+    "alt": "Actual wallet Transfer2in prover + copied deployed verifier runtime on local chain. Synthetic owned notes, local chain 31337. One tested derived-key candidate, not exhaustive cryptographic proof or live settlement."
+  },
+  {
+    "id": "06-alternatives",
+    "title": "Choose the right audit model.",
+    "check": {
+      "w": 1920,
+      "h": 1080,
+      "overflows": []
+    },
+    "alt": "Documented architectures, not a performance benchmark. Official product documentation, checked 10 Dec 2026. Specific customer adoption not established by this comparison."
+  },
+  {
+    "id": "07-evidence",
+    "title": "Three evidence classes, not one claim.",
+    "check": {
+      "w": 1920,
+      "h": 1080,
+      "overflows": []
+    },
+    "alt": "Separate the live record, independent computation and controlled local tests. 30 receipts are not 30 payment trials. Two official interfaces, not independent node operators. Separate hosted raw-data checks, not full second-host reproduction."
+  },
+  {
+    "id": "08-components",
+    "title": "Component assertions by experiment family",
+    "check": {
+      "w": 1920,
+      "h": 1080,
+      "overflows": []
+    },
+    "alt": "Frozen research package; counts are assertions, not independent transactions. Original and repeat protocols, local results and hash-pinned artifact identifiers in reviewer package."
+  },
+  {
+    "id": "09-history",
+    "title": "Historical evidence is a separate sample.",
+    "check": {
+      "w": 1920,
+      "h": 1080,
+      "overflows": []
+    },
+    "alt": "Direct-vault explorer observations collected December 9. Source: original historical-direct-vault-summary.csv. Historical records and the 30 live lifecycle receipts must not be combined as independent payments."
+  },
+  {
+    "id": "10-registry",
+    "title": "Registry authorization and key handover",
+    "check": {
+      "w": 1920,
+      "h": 1080,
+      "overflows": []
+    },
+    "alt": "Source-compiled implementation matched with seven immutable ranges masked; proxy matched exactly. 264/264 registry assertions across 12 local deployments. Integrated local cryptographic test is separate. No live privileged operation."
+  }
+]

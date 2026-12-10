@@ -1,0 +1,243 @@
+{
+  "utc": "2026-12-09T17:41:20.822881+00:00",
+  "reports": [
+    {
+      "run": "live-repeat-2026-12-09T17-32-56-164Z",
+      "raw_responses": 38,
+      "receipt_count": 7,
+      "payment_cases": 0,
+      "complete_ui_sequence": false,
+      "receipts": [
+        {
+          "hash": "0x2f73b2b8b683e969280e772be1e2c5a5096ad89eda6fbda78640009688c7f3be",
+          "block": 27720294,
+          "utc": "2026-12-09T17:33:47.000000Z",
+          "matched": true,
+          "label": "lifecycle"
+        },
+        {
+          "hash": "0x39b3b99869f9ae17a2f9e0911f4a13d8d44d87829b6065291bf6aee222908641",
+          "block": 27720217,
+          "utc": "2026-12-09T17:33:05.000000Z",
+          "matched": true,
+          "label": "lifecycle"
+        },
+        {
+          "hash": "0x3a1c3efa5178ec1f18362a87d2dcd6db1ffe426442db7d8e5373a4e7b90e7630",
+          "block": 27720287,
+          "utc": "2026-12-09T17:33:43.000000Z",
+          "matched": true,
+          "label": "lifecycle"
+        },
+        {
+          "hash": "0x48db12d88671bd57a39b6d4857240bd270129cce36402d65481ea4f1b896a832",
+          "block": 27720287,
+          "utc": "2026-12-09T17:33:43.000000Z",
+          "matched": true,
+          "label": "lifecycle"
+        },
+        {
+          "hash": "0x9e1c640fe9739224a705cf487f32cd52cb811705e86352b54bbd05abc5decc92",
+          "block": 27720218,
+          "utc": "2026-12-09T17:33:05.000000Z",
+          "matched": true,
+          "label": "lifecycle"
+        },
+        {
+          "hash": "0x9f1ca389d6ba4587376150dc2f5fe4830fa6310fbc1055ffedc6f4b2f79ab404",
+          "block": 27720226,
+          "utc": "2026-12-09T17:33:10.000000Z",
+          "matched": true,
+          "label": "lifecycle"
+        },
+        {
+          "hash": "0x9bb1a8ebfc84ce54bae9996fd78a7695aabc53c87c00ad00f4f2353ef42eab60",
+          "block": 27720346,
+          "utc": "2026-12-09T17:34:15.000000Z",
+          "matched": true,
+          "label": "shield"
+        }
+      ],
+      "recipient_snapshots": {
+        "D-registered": {
+          "utc": "2026-12-09T17:34:10.644Z",
+          "public": "2382.8111",
+          "shielded": "0"
+        }
+      },
+      "recipient_checkpoint_matches": {},
+      "recipient_full_reconciliation": false,
+      "scope": "Receipt and raw-field comparison succeeded; recipient checkpoints separately evaluated. No private-state query or universal privacy claim."
+    },
+    {
+      "run": "live-repeat-2026-12-09T17-36-46-869Z",
+      "raw_responses": 58,
+      "receipt_count": 11,
+      "payment_cases": 4,
+      "complete_ui_sequence": true,
+      "receipts": [
+        {
+          "hash": "0x15bea4b49885af0fafd5990af99cfb864559561f8526f3c7ae2148262adc9e72",
+          "block": 27720682,
+          "utc": "2026-12-09T17:37:20.000000Z",
+          "matched": true,
+          "label": "lifecycle"
+        },
+        {
+          "hash": "0x22701cd8b67c5de91b97a4e95b40c6ac302b529257ee54cf4bcc4d22e4ad31b0",
+          "block": 27720682,
+          "utc": "2026-12-09T17:37:20.000000Z",
+          "matched": true,
+          "label": "lifecycle"
+        },
+        {
+          "hash": "0x9569e7e5650a0cd4b7d16827eb8379c634199db74cf613a532b454297f2cd03c",
+          "block": 27720633,
+          "utc": "2026-12-09T17:36:53.000000Z",
+          "matched": true,
+          "label": "lifecycle"
+        },
+        {
+          "hash": "0xb9e87295a9da9489c8b0d2ef029d3ac12ddc73bfe1de2b3f3d6db609dfa7b01b",
+          "block": 27720691,
+          "utc": "2026-12-09T17:37:25.000000Z",
+          "matched": true,
+          "label": "lifecycle"
+        },
+        {
+          "hash": "0xc53d35ccc91625c6d769700e958a79db102d192530bd9f936c8e6e3da807987b",
+          "block": 27720642,
+          "utc": "2026-12-09T17:36:58.000000Z",
+          "matched": true,
+          "label": "lifecycle"
+        },
+        {
+          "hash": "0xcf56d627e6c02196fd2faf72eb082db5cc7eb65d45e51d12f75dd7e27c62e04b",
+          "block": 27720633,
+          "utc": "2026-12-09T17:36:53.000000Z",
+          "matched": true,
+          "label": "lifecycle"
+        },
+        {
+          "hash": "0x667eb16120982df44f1671802061134dd43f3ceaa395e0de8953879d0620d249",
+          "block": 27720779,
+          "utc": "2026-12-09T17:38:13.000000Z",
+          "matched": true,
+          "label": "public-23",
+          "amount": 23,
+          "mode": "public",
+          "calldata": [
+            true,
+            true,
+            true
+          ],
+          "raw_logs": [
+            true,
+            true,
+            true
+          ],
+          "public_control_exact_event": true
+        },
+        {
+          "hash": "0x385f72b56ce664ecb14ddf71d9cea832431084d826c50dced9693c63e2857ce6",
+          "block": 27720736,
+          "utc": "2026-12-09T17:37:49.000000Z",
+          "matched": true,
+          "label": "shield"
+        },
+        {
+          "hash": "0xec656c9cc7b79d8e490afec1986f8656bc1a19c2925c552d4f5289ebb0457021",
+          "block": 27720809,
+          "utc": "2026-12-09T17:38:29.000000Z",
+          "matched": true,
+          "label": "shielded-23-a",
+          "amount": 23,
+          "mode": "shielded",
+          "calldata": [
+            false,
+            false,
+            false
+          ],
+          "raw_logs": [
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "hash": "0x284f00834479545c33888f41f09a94f01ef5c8cd245bf026c2096a3dff62fdd4",
+          "block": 27720861,
+          "utc": "2026-12-09T17:38:58.000000Z",
+          "matched": true,
+          "label": "shielded-23-b",
+          "amount": 23,
+          "mode": "shielded",
+          "calldata": [
+            false,
+            false,
+            false
+          ],
+          "raw_logs": [
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "hash": "0x635b5d0ac263beb1506cf53c72151f8c6abc027307fb141341ed85e218d5684b",
+          "block": 27720836,
+          "utc": "2026-12-09T17:38:44.000000Z",
+          "matched": true,
+          "label": "shielded-41",
+          "amount": 41,
+          "mode": "shielded",
+          "calldata": [
+            false,
+            false,
+            false
+          ],
+          "raw_logs": [
+            false,
+            false,
+            false
+          ]
+        }
+      ],
+      "recipient_snapshots": {
+        "D-registered": {
+          "utc": "2026-12-09T17:37:44.795Z",
+          "public": "2382.8129",
+          "shielded": "0"
+        },
+        "public-23-recipient": {
+          "utc": "2026-12-09T17:38:17.442Z",
+          "public": "2405.8129",
+          "shielded": "0"
+        },
+        "shielded-23-a-recipient": {
+          "utc": "2026-12-09T17:38:33.941Z",
+          "public": "2405.8129",
+          "shielded": "0"
+        },
+        "shielded-41-recipient": {
+          "utc": "2026-12-09T17:38:48.432Z",
+          "public": "2405.8129",
+          "shielded": "64"
+        },
+        "shielded-23-b-recipient": {
+          "utc": "2026-12-09T17:39:02.378Z",
+          "public": "2405.8129",
+          "shielded": "64"
+        }
+      },
+      "recipient_checkpoint_matches": {
+        "public-23-recipient": true,
+        "shielded-23-a-recipient": false,
+        "shielded-41-recipient": true,
+        "shielded-23-b-recipient": false
+      },
+      "recipient_full_reconciliation": false,
+      "scope": "Receipt and raw-field comparison succeeded; recipient checkpoints separately evaluated. No private-state query or universal privacy claim."
+    }
+  ]
+}

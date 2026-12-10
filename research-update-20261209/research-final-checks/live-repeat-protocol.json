@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-09",
+  "scope": "New two owned disposable wallet accounts, normal testnet wallet UI, one faucet request each only, no retries or bypass, no real tokens or other users' accounts. Public control 23 RLS; shielded 23, 41, 23 RLS. Same sender/recipient within repeat, distinct from original pair. Stop on any service limit, failed proof, insufficient funds, or ambiguous UI. Save timestamps and successful hashes immediately; independent RPC and explorer receipts and exact-field tests. No statistical anonymity or real auditor claim.",
+  "expected": [
+    "public control exposes known sender, recipient, amount",
+    "shielded literal known fields absent in calldata and logs",
+    "recipient balance moves +23 public then +23,+41,+23 shielded"
+  ],
+  "predeclared": true
+}

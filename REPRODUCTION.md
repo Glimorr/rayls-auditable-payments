@@ -1,5 +1,7 @@
 # Reproduce the results
 
+**December 10 research update:** start with [the extended research package](research-update-20261209/START-HERE.md). The instructions below describe the original December 9 baseline, preserved byte-for-byte inside the update at repo/ and at the pinned original commit.
+
 This package contains only selected original evidence and scripts. The private research archive holds 27 fresh API files; this public subset contains 24 transaction and log responses (12 transactions), with their own filtered manifest. The separate source manifest points to official explorer verification bundles rather than redistributing third-party source. No private keys, passkeys or unrelated account directory screenshots are included.
 
 ## Live payment comparison

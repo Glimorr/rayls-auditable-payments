@@ -1,0 +1,17 @@
+
+========================================================================
+LIVE NODE + VERIFIED SOURCE | fixed block
+========================================================================
+Block: 27692553 | chain 7295799
+0x2946835eef21b6cad81ae3176032c6b5ac88407ed53c4a7f548b780dd8750df6
+ERC1967 proxy implementation slot matches: 0x2b42b07DB605Aea29Ef2768D249cE8d17c4267F4
+registry-proxy.json | 170 bytes | EXACT NODE/EXPLORER MATCH
+  source response digest match: True
+  runtime SHA256: e827b69af8d452d9928fb04dfd803223d485cbe6cdae0a2c699c27d284d98f4f
+registry-implementation.json | 15168 bytes | EXACT NODE/EXPLORER MATCH
+  source response digest match: True
+  runtime SHA256: eae98b6ca2dffb223e26dfadeeebf4f6c59763aaf4f6aef0edfd77e11d054eee
+Registry-listed auditor accounts: 7 | active: 4
+Public role status only; no identity or decrypted records inferred.
+
+PASS | DEPLOYMENT | 2026-12-09T13:22:38+00:00

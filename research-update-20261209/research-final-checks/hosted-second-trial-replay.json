@@ -1,0 +1,75 @@
+{
+  "scope": "Separate hosted JavaScript execution of saved raw RPC archive; same on-chain observations, not separate node operator or new trials. Byte-aligned exact field scan.",
+  "results": [
+    {
+      "label": "public-23",
+      "hash": "0x667eb16120982df44f1671802061134dd43f3ceaa395e0de8953879d0620d249",
+      "amount": 23,
+      "calldata": [
+        true,
+        true,
+        true
+      ],
+      "raw_logs": [
+        true,
+        true,
+        true
+      ],
+      "provenance": true,
+      "passed": true
+    },
+    {
+      "label": "shielded-23-a",
+      "hash": "0xec656c9cc7b79d8e490afec1986f8656bc1a19c2925c552d4f5289ebb0457021",
+      "amount": 23,
+      "calldata": [
+        false,
+        false,
+        false
+      ],
+      "raw_logs": [
+        false,
+        false,
+        false
+      ],
+      "provenance": true,
+      "passed": true
+    },
+    {
+      "label": "shielded-41",
+      "hash": "0x635b5d0ac263beb1506cf53c72151f8c6abc027307fb141341ed85e218d5684b",
+      "amount": 41,
+      "calldata": [
+        false,
+        false,
+        false
+      ],
+      "raw_logs": [
+        false,
+        false,
+        false
+      ],
+      "provenance": true,
+      "passed": true
+    },
+    {
+      "label": "shielded-23-b",
+      "hash": "0x284f00834479545c33888f41f09a94f01ef5c8cd245bf026c2096a3dff62fdd4",
+      "amount": 23,
+      "calldata": [
+        false,
+        false,
+        false
+      ],
+      "raw_logs": [
+        false,
+        false,
+        false
+      ],
+      "provenance": true,
+      "passed": true
+    }
+  ],
+  "passed": 4,
+  "total": 4
+}

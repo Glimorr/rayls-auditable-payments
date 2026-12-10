@@ -1,0 +1,80 @@
+{
+  "commit": "5d873893e043b515d8cc0471e83374029befe6ca",
+  "cases": [
+    {
+      "name": "public-control",
+      "amount": "17",
+      "hash": "0x4d0536c55a8469ad0ef472a74345f298187d9e7c5710df75d04b1080e9220d27",
+      "block": 27672454,
+      "membership": true,
+      "calldata": [
+        true,
+        true,
+        true
+      ],
+      "logs": [
+        true,
+        true,
+        true
+      ],
+      "passed": true
+    },
+    {
+      "name": "shielded-17-1",
+      "amount": "17",
+      "hash": "0x2b21f40097fd9a7a3a7b08f2b8b0479e7ab0d8859494ceb305ee30bbb8cd526c",
+      "block": 27672557,
+      "membership": true,
+      "calldata": [
+        false,
+        false,
+        false
+      ],
+      "logs": [
+        false,
+        false,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "name": "shielded-31",
+      "amount": "31",
+      "hash": "0x5e6fe10fc44c7aed9b7654e34a1419b94fb7928e06a6c73650c937d3d862b3f9",
+      "block": 27672676,
+      "membership": true,
+      "calldata": [
+        false,
+        false,
+        false
+      ],
+      "logs": [
+        false,
+        false,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "name": "shielded-17-2",
+      "amount": "17",
+      "hash": "0x4a7fb6ed537bcd6a6b729ff22e968227201bc4cfbda94bc3d161a7feebd2f509",
+      "block": 27672742,
+      "membership": true,
+      "calldata": [
+        false,
+        false,
+        false
+      ],
+      "logs": [
+        false,
+        false,
+        false
+      ],
+      "passed": true
+    }
+  ],
+  "passed": 4,
+  "total": 4,
+  "scope": "Portable raw archive replay; not independent live transactions."
+}

@@ -1,0 +1,68 @@
+
+========================================================================
+FRESH EXPLORER RETRIEVAL | read-only HTTPS GET
+========================================================================
+Checked at 2026-12-09T13:22:21+00:00 | official explorer, not independent node RPC.
+FAUCET-RLS-A | SUCCESS | block 27669289
+0x09ccb79771af4da7c67ef5874787b6385ce9018feb0daf9632dcf48128ce1527
+UTC: 2026-12-09T09:47:46.000000Z | logs: 1
+Block hash: 0xb12f80bc6e939aa9141b99eace6d75fac5673da11015db63ae314bc37bcdeb0b
+FAUCET-RLS-B | SUCCESS | block 27669533
+0xa0d6dad07355519cbb80c2f1b8707701659183d15f65872ffe95cdb401718408
+UTC: 2026-12-09T09:50:31.000000Z | logs: 1
+Block hash: 0x5138aaa1204653417780c7d57553b96a6b49033aa2b8be19937877559f59f989
+FAUCET-USDR-A | SUCCESS | block 27669289
+0xc2830bd93f97efc43458ee2c4284926d5c3a9f92ab046c60f1e60a925db1f809
+UTC: 2026-12-09T09:47:46.000000Z | logs: 2
+Block hash: 0xb12f80bc6e939aa9141b99eace6d75fac5673da11015db63ae314bc37bcdeb0b
+FAUCET-USDR-B | SUCCESS | block 27669533
+0x677b1b1ad55ad4984e2d455c2e8c04b380a107dfb3e79f0c5900b1151f9bd84a
+UTC: 2026-12-09T09:50:31.000000Z | logs: 2
+Block hash: 0x5138aaa1204653417780c7d57553b96a6b49033aa2b8be19937877559f59f989
+PUBLIC-CONTROL | SUCCESS | block 27672454
+0x4d0536c55a8469ad0ef472a74345f298187d9e7c5710df75d04b1080e9220d27
+UTC: 2026-12-09T10:17:15.000000Z | logs: 15
+Block hash: 0x3e64c7f5bb9b2a16d9bc3c11ecc70a8a5e32c21bd1a3255de158ec7bc7aa3de7
+REGISTRATION | SUCCESS | block 27669306
+0xbec6106b8b9db546c81afe59f1d942834937e6d7464e555cd32d49134dde05a9
+UTC: 2026-12-09T09:48:05.000000Z | logs: 10
+Block hash: 0x796dd394d7bb4896b7e5e352f6c9de2616edd974d85becc5b6a291439299134b
+REGISTRATION-B | SUCCESS | block 27669570
+0xf2ed41d504f010de98921a5e14531004098f48c7eff14aa88acd8796f186c56b
+UTC: 2026-12-09T09:50:52.000000Z | logs: 10
+Block hash: 0x9e8dfa2d537881681f6ec50e74faa5a6a12dde74a4fcf6ef0ae1931f74cf4d40
+SHIELD-A | SUCCESS | block 27669455
+0x05008a48ec51b4ca3af1d09bdfb80f92f488ee5055137551dadfe4253b02e38f
+UTC: 2026-12-09T09:49:48.000000Z | logs: 12
+Block hash: 0x7bf45302d4e637041e2c686af9f7b7dfa406a632c23d277c7528c048f4b0454c
+SHIELDED-17-1 | SUCCESS | block 27672557
+0x2b21f40097fd9a7a3a7b08f2b8b0479e7ab0d8859494ceb305ee30bbb8cd526c
+UTC: 2026-12-09T10:18:12.000000Z | logs: 11
+Block hash: 0x8b37c6b970fafa30fdd8fc7a3cc032ab0d2e5ca914c62614c4c26c204f64f729
+SHIELDED-17-2 | SUCCESS | block 27672742
+0x4a7fb6ed537bcd6a6b729ff22e968227201bc4cfbda94bc3d161a7feebd2f509
+UTC: 2026-12-09T10:19:53.000000Z | logs: 11
+Block hash: 0x3b24299d3a008a4adb381f227fb0c69199b4b486e3e6261b394a66be1f5b31eb
+SHIELDED-31 | SUCCESS | block 27672676
+0x5e6fe10fc44c7aed9b7654e34a1419b94fb7928e06a6c73650c937d3d862b3f9
+UTC: 2026-12-09T10:19:17.000000Z | logs: 11
+Block hash: 0x3709a3c01ee8946fc045b7cf82855abcb62057b8abe0ce09025edc620f1d9077
+UNSHIELD-A | SUCCESS | block 27672885
+0xbf045cd22cfce2a8ed06bee91638630c0ae2aa241112facc941b454627df53f4
+UTC: 2026-12-09T10:21:11.000000Z | logs: 13
+Block hash: 0xfa0cfb6b4fe8c58add528f309146af77fa2f8a28cc7000b4cafd8a9599ab3fe5
+
+MATCHED 12 / 12 saved vs freshly retrieved stable records.
+
+========================================================================
+MATCHED PAYMENT VISIBILITY | exact-field check
+========================================================================
+Known ground truth: same controlled account pair, test RLS.
+CASE                 AMOUNT       CALLDATA A/B/N     LOGS A/B/N
+public-control          17 RLS     YES / YES / YES      YES / YES / YES
+shielded-17-1           17 RLS     NO  / NO  / NO       NO  / NO  / NO 
+shielded-31             31 RLS     NO  / NO  / NO       NO  / NO  / NO 
+shielded-17-2           17 RLS     NO  / NO  / NO       NO  / NO  / NO 
+A=sender, B=recipient, N=amount. Not a general inference test.
+
+PASS | LIVE-ALL | 2026-12-09T13:22:27+00:00

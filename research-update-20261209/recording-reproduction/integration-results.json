@@ -1,0 +1,956 @@
+{
+  "started": "2026-12-09T18:02:05.007Z",
+  "finished": "2026-12-09T18:02:06.142Z",
+  "node": "v22.23.3",
+  "chain_id": "31337",
+  "compiler": "0.8.28+commit.7893614a.Emscripten.clang",
+  "protocol_sha256": "d47066f05a8338861de2b5732c38682e5d46c771ec71c80470ef63d557e1bc6e",
+  "runner_sha256": "6f20f3ce1ff5d4c5a48f05f0b0b8e5698194b27eee52ddb10ee2a10dd07aedd0",
+  "wasm_sha256": "6e43fe4411940014c76f0414b7d69f8b025480e618f1d6b6127a0d7777f9cb46",
+  "bundle_sha256": "167bafc3d8e6e8666ec771e25c3e9d1d35ce2dfe8a3e3bd5c10afca600d2cdd2",
+  "bytecode": {
+    "registry": {
+      "full_match_after_immutable_mask": true,
+      "executable_match_after_immutable_mask": true,
+      "explorer_bytes": 15168,
+      "compiled_bytes": 15168,
+      "immutable_ranges": [
+        {
+          "length": 32,
+          "start": 3291
+        },
+        {
+          "length": 32,
+          "start": 2463
+        },
+        {
+          "length": 32,
+          "start": 2527
+        },
+        {
+          "length": 32,
+          "start": 2914
+        },
+        {
+          "length": 32,
+          "start": 2978
+        },
+        {
+          "length": 32,
+          "start": 3123
+        },
+        {
+          "length": 32,
+          "start": 3364
+        }
+      ]
+    },
+    "proxy": {
+      "full_match_after_immutable_mask": true,
+      "executable_match_after_immutable_mask": true,
+      "explorer_bytes": 170,
+      "compiled_bytes": 170,
+      "immutable_ranges": []
+    }
+  },
+  "deployments": [
+    {
+      "deployment": 1,
+      "registry": "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512",
+      "implementation": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+      "local_chain": "31337"
+    },
+    {
+      "deployment": 2,
+      "registry": "0xCf7Ed3AccA5a467e9e704C703E8D87F634fB0Fc9",
+      "implementation": "0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0",
+      "local_chain": "31337"
+    },
+    {
+      "deployment": 3,
+      "registry": "0x5FC8d32690cc91D4c39d9d3abcBD16989F875707",
+      "implementation": "0xDc64a140Aa3E981100a9becA4E685f962f0cF6C9",
+      "local_chain": "31337"
+    }
+  ],
+  "rows": [
+    {
+      "deployment": 1,
+      "subject": "registry",
+      "name": "bytecode_match",
+      "pass": true
+    },
+    {
+      "deployment": 1,
+      "subject": "registry",
+      "name": "initial_auditor_active",
+      "pass": true
+    },
+    {
+      "deployment": 1,
+      "subject": "registry",
+      "name": "outsider_not_auditor",
+      "pass": true
+    },
+    {
+      "deployment": 1,
+      "subject": "registry",
+      "name": "authorized_invite_pending",
+      "pass": true
+    },
+    {
+      "deployment": 1,
+      "subject": "registry",
+      "name": "pending_personal_key_recorded",
+      "pass": true
+    },
+    {
+      "deployment": 1,
+      "subject": "registry",
+      "name": "unauthorized_handover_rejected",
+      "pass": true
+    },
+    {
+      "deployment": 1,
+      "subject": "registry",
+      "name": "authorized_handover_active",
+      "pass": true
+    },
+    {
+      "deployment": 1,
+      "subject": "registry",
+      "name": "recovered_deployment_key_matches",
+      "pass": true
+    },
+    {
+      "deployment": 1,
+      "subject": "account-1",
+      "name": "registered",
+      "pass": true
+    },
+    {
+      "deployment": 1,
+      "subject": "account-1",
+      "name": "public_registry_ciphertext_matches",
+      "pass": true
+    },
+    {
+      "deployment": 1,
+      "subject": "account-1",
+      "name": "initial_auditor_recovered_view_key",
+      "pass": true
+    },
+    {
+      "deployment": 1,
+      "subject": "account-1",
+      "name": "second_auditor_recovered_view_key",
+      "pass": true
+    },
+    {
+      "deployment": 1,
+      "subject": "account-1",
+      "name": "outsider_escrow_rejected",
+      "pass": true
+    },
+    {
+      "deployment": 1,
+      "subject": "account-1",
+      "name": "wrong_deployment_escrow_rejected",
+      "pass": true
+    },
+    {
+      "deployment": 1,
+      "subject": "account-1-17",
+      "name": "recipient_note_matches",
+      "pass": true
+    },
+    {
+      "deployment": 1,
+      "subject": "account-1-17",
+      "name": "initial_auditor_note_matches",
+      "pass": true
+    },
+    {
+      "deployment": 1,
+      "subject": "account-1-17",
+      "name": "second_auditor_note_matches",
+      "pass": true
+    },
+    {
+      "deployment": 1,
+      "subject": "account-1-17",
+      "name": "outsider_note_rejected",
+      "pass": true
+    },
+    {
+      "deployment": 1,
+      "subject": "account-1-17",
+      "name": "tampered_note_rejected",
+      "pass": true
+    },
+    {
+      "deployment": 1,
+      "subject": "account-1-17",
+      "name": "recomputed_commitment_matches",
+      "pass": true
+    },
+    {
+      "deployment": 1,
+      "subject": "account-1-31",
+      "name": "recipient_note_matches",
+      "pass": true
+    },
+    {
+      "deployment": 1,
+      "subject": "account-1-31",
+      "name": "initial_auditor_note_matches",
+      "pass": true
+    },
+    {
+      "deployment": 1,
+      "subject": "account-1-31",
+      "name": "second_auditor_note_matches",
+      "pass": true
+    },
+    {
+      "deployment": 1,
+      "subject": "account-1-31",
+      "name": "outsider_note_rejected",
+      "pass": true
+    },
+    {
+      "deployment": 1,
+      "subject": "account-1-31",
+      "name": "tampered_note_rejected",
+      "pass": true
+    },
+    {
+      "deployment": 1,
+      "subject": "account-1-31",
+      "name": "recomputed_commitment_matches",
+      "pass": true
+    },
+    {
+      "deployment": 1,
+      "subject": "account-2",
+      "name": "registered",
+      "pass": true
+    },
+    {
+      "deployment": 1,
+      "subject": "account-2",
+      "name": "public_registry_ciphertext_matches",
+      "pass": true
+    },
+    {
+      "deployment": 1,
+      "subject": "account-2",
+      "name": "initial_auditor_recovered_view_key",
+      "pass": true
+    },
+    {
+      "deployment": 1,
+      "subject": "account-2",
+      "name": "second_auditor_recovered_view_key",
+      "pass": true
+    },
+    {
+      "deployment": 1,
+      "subject": "account-2",
+      "name": "outsider_escrow_rejected",
+      "pass": true
+    },
+    {
+      "deployment": 1,
+      "subject": "account-2",
+      "name": "wrong_deployment_escrow_rejected",
+      "pass": true
+    },
+    {
+      "deployment": 1,
+      "subject": "account-2-17",
+      "name": "recipient_note_matches",
+      "pass": true
+    },
+    {
+      "deployment": 1,
+      "subject": "account-2-17",
+      "name": "initial_auditor_note_matches",
+      "pass": true
+    },
+    {
+      "deployment": 1,
+      "subject": "account-2-17",
+      "name": "second_auditor_note_matches",
+      "pass": true
+    },
+    {
+      "deployment": 1,
+      "subject": "account-2-17",
+      "name": "outsider_note_rejected",
+      "pass": true
+    },
+    {
+      "deployment": 1,
+      "subject": "account-2-17",
+      "name": "tampered_note_rejected",
+      "pass": true
+    },
+    {
+      "deployment": 1,
+      "subject": "account-2-17",
+      "name": "recomputed_commitment_matches",
+      "pass": true
+    },
+    {
+      "deployment": 1,
+      "subject": "account-2-31",
+      "name": "recipient_note_matches",
+      "pass": true
+    },
+    {
+      "deployment": 1,
+      "subject": "account-2-31",
+      "name": "initial_auditor_note_matches",
+      "pass": true
+    },
+    {
+      "deployment": 1,
+      "subject": "account-2-31",
+      "name": "second_auditor_note_matches",
+      "pass": true
+    },
+    {
+      "deployment": 1,
+      "subject": "account-2-31",
+      "name": "outsider_note_rejected",
+      "pass": true
+    },
+    {
+      "deployment": 1,
+      "subject": "account-2-31",
+      "name": "tampered_note_rejected",
+      "pass": true
+    },
+    {
+      "deployment": 1,
+      "subject": "account-2-31",
+      "name": "recomputed_commitment_matches",
+      "pass": true
+    },
+    {
+      "deployment": 2,
+      "subject": "registry",
+      "name": "bytecode_match",
+      "pass": true
+    },
+    {
+      "deployment": 2,
+      "subject": "registry",
+      "name": "initial_auditor_active",
+      "pass": true
+    },
+    {
+      "deployment": 2,
+      "subject": "registry",
+      "name": "outsider_not_auditor",
+      "pass": true
+    },
+    {
+      "deployment": 2,
+      "subject": "registry",
+      "name": "authorized_invite_pending",
+      "pass": true
+    },
+    {
+      "deployment": 2,
+      "subject": "registry",
+      "name": "pending_personal_key_recorded",
+      "pass": true
+    },
+    {
+      "deployment": 2,
+      "subject": "registry",
+      "name": "unauthorized_handover_rejected",
+      "pass": true
+    },
+    {
+      "deployment": 2,
+      "subject": "registry",
+      "name": "authorized_handover_active",
+      "pass": true
+    },
+    {
+      "deployment": 2,
+      "subject": "registry",
+      "name": "recovered_deployment_key_matches",
+      "pass": true
+    },
+    {
+      "deployment": 2,
+      "subject": "account-1",
+      "name": "registered",
+      "pass": true
+    },
+    {
+      "deployment": 2,
+      "subject": "account-1",
+      "name": "public_registry_ciphertext_matches",
+      "pass": true
+    },
+    {
+      "deployment": 2,
+      "subject": "account-1",
+      "name": "initial_auditor_recovered_view_key",
+      "pass": true
+    },
+    {
+      "deployment": 2,
+      "subject": "account-1",
+      "name": "second_auditor_recovered_view_key",
+      "pass": true
+    },
+    {
+      "deployment": 2,
+      "subject": "account-1",
+      "name": "outsider_escrow_rejected",
+      "pass": true
+    },
+    {
+      "deployment": 2,
+      "subject": "account-1",
+      "name": "wrong_deployment_escrow_rejected",
+      "pass": true
+    },
+    {
+      "deployment": 2,
+      "subject": "account-1-17",
+      "name": "recipient_note_matches",
+      "pass": true
+    },
+    {
+      "deployment": 2,
+      "subject": "account-1-17",
+      "name": "initial_auditor_note_matches",
+      "pass": true
+    },
+    {
+      "deployment": 2,
+      "subject": "account-1-17",
+      "name": "second_auditor_note_matches",
+      "pass": true
+    },
+    {
+      "deployment": 2,
+      "subject": "account-1-17",
+      "name": "outsider_note_rejected",
+      "pass": true
+    },
+    {
+      "deployment": 2,
+      "subject": "account-1-17",
+      "name": "tampered_note_rejected",
+      "pass": true
+    },
+    {
+      "deployment": 2,
+      "subject": "account-1-17",
+      "name": "recomputed_commitment_matches",
+      "pass": true
+    },
+    {
+      "deployment": 2,
+      "subject": "account-1-31",
+      "name": "recipient_note_matches",
+      "pass": true
+    },
+    {
+      "deployment": 2,
+      "subject": "account-1-31",
+      "name": "initial_auditor_note_matches",
+      "pass": true
+    },
+    {
+      "deployment": 2,
+      "subject": "account-1-31",
+      "name": "second_auditor_note_matches",
+      "pass": true
+    },
+    {
+      "deployment": 2,
+      "subject": "account-1-31",
+      "name": "outsider_note_rejected",
+      "pass": true
+    },
+    {
+      "deployment": 2,
+      "subject": "account-1-31",
+      "name": "tampered_note_rejected",
+      "pass": true
+    },
+    {
+      "deployment": 2,
+      "subject": "account-1-31",
+      "name": "recomputed_commitment_matches",
+      "pass": true
+    },
+    {
+      "deployment": 2,
+      "subject": "account-2",
+      "name": "registered",
+      "pass": true
+    },
+    {
+      "deployment": 2,
+      "subject": "account-2",
+      "name": "public_registry_ciphertext_matches",
+      "pass": true
+    },
+    {
+      "deployment": 2,
+      "subject": "account-2",
+      "name": "initial_auditor_recovered_view_key",
+      "pass": true
+    },
+    {
+      "deployment": 2,
+      "subject": "account-2",
+      "name": "second_auditor_recovered_view_key",
+      "pass": true
+    },
+    {
+      "deployment": 2,
+      "subject": "account-2",
+      "name": "outsider_escrow_rejected",
+      "pass": true
+    },
+    {
+      "deployment": 2,
+      "subject": "account-2",
+      "name": "wrong_deployment_escrow_rejected",
+      "pass": true
+    },
+    {
+      "deployment": 2,
+      "subject": "account-2-17",
+      "name": "recipient_note_matches",
+      "pass": true
+    },
+    {
+      "deployment": 2,
+      "subject": "account-2-17",
+      "name": "initial_auditor_note_matches",
+      "pass": true
+    },
+    {
+      "deployment": 2,
+      "subject": "account-2-17",
+      "name": "second_auditor_note_matches",
+      "pass": true
+    },
+    {
+      "deployment": 2,
+      "subject": "account-2-17",
+      "name": "outsider_note_rejected",
+      "pass": true
+    },
+    {
+      "deployment": 2,
+      "subject": "account-2-17",
+      "name": "tampered_note_rejected",
+      "pass": true
+    },
+    {
+      "deployment": 2,
+      "subject": "account-2-17",
+      "name": "recomputed_commitment_matches",
+      "pass": true
+    },
+    {
+      "deployment": 2,
+      "subject": "account-2-31",
+      "name": "recipient_note_matches",
+      "pass": true
+    },
+    {
+      "deployment": 2,
+      "subject": "account-2-31",
+      "name": "initial_auditor_note_matches",
+      "pass": true
+    },
+    {
+      "deployment": 2,
+      "subject": "account-2-31",
+      "name": "second_auditor_note_matches",
+      "pass": true
+    },
+    {
+      "deployment": 2,
+      "subject": "account-2-31",
+      "name": "outsider_note_rejected",
+      "pass": true
+    },
+    {
+      "deployment": 2,
+      "subject": "account-2-31",
+      "name": "tampered_note_rejected",
+      "pass": true
+    },
+    {
+      "deployment": 2,
+      "subject": "account-2-31",
+      "name": "recomputed_commitment_matches",
+      "pass": true
+    },
+    {
+      "deployment": 3,
+      "subject": "registry",
+      "name": "bytecode_match",
+      "pass": true
+    },
+    {
+      "deployment": 3,
+      "subject": "registry",
+      "name": "initial_auditor_active",
+      "pass": true
+    },
+    {
+      "deployment": 3,
+      "subject": "registry",
+      "name": "outsider_not_auditor",
+      "pass": true
+    },
+    {
+      "deployment": 3,
+      "subject": "registry",
+      "name": "authorized_invite_pending",
+      "pass": true
+    },
+    {
+      "deployment": 3,
+      "subject": "registry",
+      "name": "pending_personal_key_recorded",
+      "pass": true
+    },
+    {
+      "deployment": 3,
+      "subject": "registry",
+      "name": "unauthorized_handover_rejected",
+      "pass": true
+    },
+    {
+      "deployment": 3,
+      "subject": "registry",
+      "name": "authorized_handover_active",
+      "pass": true
+    },
+    {
+      "deployment": 3,
+      "subject": "registry",
+      "name": "recovered_deployment_key_matches",
+      "pass": true
+    },
+    {
+      "deployment": 3,
+      "subject": "account-1",
+      "name": "registered",
+      "pass": true
+    },
+    {
+      "deployment": 3,
+      "subject": "account-1",
+      "name": "public_registry_ciphertext_matches",
+      "pass": true
+    },
+    {
+      "deployment": 3,
+      "subject": "account-1",
+      "name": "initial_auditor_recovered_view_key",
+      "pass": true
+    },
+    {
+      "deployment": 3,
+      "subject": "account-1",
+      "name": "second_auditor_recovered_view_key",
+      "pass": true
+    },
+    {
+      "deployment": 3,
+      "subject": "account-1",
+      "name": "outsider_escrow_rejected",
+      "pass": true
+    },
+    {
+      "deployment": 3,
+      "subject": "account-1",
+      "name": "wrong_deployment_escrow_rejected",
+      "pass": true
+    },
+    {
+      "deployment": 3,
+      "subject": "account-1-17",
+      "name": "recipient_note_matches",
+      "pass": true
+    },
+    {
+      "deployment": 3,
+      "subject": "account-1-17",
+      "name": "initial_auditor_note_matches",
+      "pass": true
+    },
+    {
+      "deployment": 3,
+      "subject": "account-1-17",
+      "name": "second_auditor_note_matches",
+      "pass": true
+    },
+    {
+      "deployment": 3,
+      "subject": "account-1-17",
+      "name": "outsider_note_rejected",
+      "pass": true
+    },
+    {
+      "deployment": 3,
+      "subject": "account-1-17",
+      "name": "tampered_note_rejected",
+      "pass": true
+    },
+    {
+      "deployment": 3,
+      "subject": "account-1-17",
+      "name": "recomputed_commitment_matches",
+      "pass": true
+    },
+    {
+      "deployment": 3,
+      "subject": "account-1-31",
+      "name": "recipient_note_matches",
+      "pass": true
+    },
+    {
+      "deployment": 3,
+      "subject": "account-1-31",
+      "name": "initial_auditor_note_matches",
+      "pass": true
+    },
+    {
+      "deployment": 3,
+      "subject": "account-1-31",
+      "name": "second_auditor_note_matches",
+      "pass": true
+    },
+    {
+      "deployment": 3,
+      "subject": "account-1-31",
+      "name": "outsider_note_rejected",
+      "pass": true
+    },
+    {
+      "deployment": 3,
+      "subject": "account-1-31",
+      "name": "tampered_note_rejected",
+      "pass": true
+    },
+    {
+      "deployment": 3,
+      "subject": "account-1-31",
+      "name": "recomputed_commitment_matches",
+      "pass": true
+    },
+    {
+      "deployment": 3,
+      "subject": "account-2",
+      "name": "registered",
+      "pass": true
+    },
+    {
+      "deployment": 3,
+      "subject": "account-2",
+      "name": "public_registry_ciphertext_matches",
+      "pass": true
+    },
+    {
+      "deployment": 3,
+      "subject": "account-2",
+      "name": "initial_auditor_recovered_view_key",
+      "pass": true
+    },
+    {
+      "deployment": 3,
+      "subject": "account-2",
+      "name": "second_auditor_recovered_view_key",
+      "pass": true
+    },
+    {
+      "deployment": 3,
+      "subject": "account-2",
+      "name": "outsider_escrow_rejected",
+      "pass": true
+    },
+    {
+      "deployment": 3,
+      "subject": "account-2",
+      "name": "wrong_deployment_escrow_rejected",
+      "pass": true
+    },
+    {
+      "deployment": 3,
+      "subject": "account-2-17",
+      "name": "recipient_note_matches",
+      "pass": true
+    },
+    {
+      "deployment": 3,
+      "subject": "account-2-17",
+      "name": "initial_auditor_note_matches",
+      "pass": true
+    },
+    {
+      "deployment": 3,
+      "subject": "account-2-17",
+      "name": "second_auditor_note_matches",
+      "pass": true
+    },
+    {
+      "deployment": 3,
+      "subject": "account-2-17",
+      "name": "outsider_note_rejected",
+      "pass": true
+    },
+    {
+      "deployment": 3,
+      "subject": "account-2-17",
+      "name": "tampered_note_rejected",
+      "pass": true
+    },
+    {
+      "deployment": 3,
+      "subject": "account-2-17",
+      "name": "recomputed_commitment_matches",
+      "pass": true
+    },
+    {
+      "deployment": 3,
+      "subject": "account-2-31",
+      "name": "recipient_note_matches",
+      "pass": true
+    },
+    {
+      "deployment": 3,
+      "subject": "account-2-31",
+      "name": "initial_auditor_note_matches",
+      "pass": true
+    },
+    {
+      "deployment": 3,
+      "subject": "account-2-31",
+      "name": "second_auditor_note_matches",
+      "pass": true
+    },
+    {
+      "deployment": 3,
+      "subject": "account-2-31",
+      "name": "outsider_note_rejected",
+      "pass": true
+    },
+    {
+      "deployment": 3,
+      "subject": "account-2-31",
+      "name": "tampered_note_rejected",
+      "pass": true
+    },
+    {
+      "deployment": 3,
+      "subject": "account-2-31",
+      "name": "recomputed_commitment_matches",
+      "pass": true
+    }
+  ],
+  "totals": {
+    "bytecode_match": {
+      "passed": 3,
+      "total": 3
+    },
+    "initial_auditor_active": {
+      "passed": 3,
+      "total": 3
+    },
+    "outsider_not_auditor": {
+      "passed": 3,
+      "total": 3
+    },
+    "authorized_invite_pending": {
+      "passed": 3,
+      "total": 3
+    },
+    "pending_personal_key_recorded": {
+      "passed": 3,
+      "total": 3
+    },
+    "unauthorized_handover_rejected": {
+      "passed": 3,
+      "total": 3
+    },
+    "authorized_handover_active": {
+      "passed": 3,
+      "total": 3
+    },
+    "recovered_deployment_key_matches": {
+      "passed": 3,
+      "total": 3
+    },
+    "registered": {
+      "passed": 6,
+      "total": 6
+    },
+    "public_registry_ciphertext_matches": {
+      "passed": 6,
+      "total": 6
+    },
+    "initial_auditor_recovered_view_key": {
+      "passed": 6,
+      "total": 6
+    },
+    "second_auditor_recovered_view_key": {
+      "passed": 6,
+      "total": 6
+    },
+    "outsider_escrow_rejected": {
+      "passed": 6,
+      "total": 6
+    },
+    "wrong_deployment_escrow_rejected": {
+      "passed": 6,
+      "total": 6
+    },
+    "recipient_note_matches": {
+      "passed": 12,
+      "total": 12
+    },
+    "initial_auditor_note_matches": {
+      "passed": 12,
+      "total": 12
+    },
+    "second_auditor_note_matches": {
+      "passed": 12,
+      "total": 12
+    },
+    "outsider_note_rejected": {
+      "passed": 12,
+      "total": 12
+    },
+    "tampered_note_rejected": {
+      "passed": 12,
+      "total": 12
+    },
+    "recomputed_commitment_matches": {
+      "passed": 12,
+      "total": 12
+    }
+  },
+  "passed": 132,
+  "total": 132,
+  "expectedCount": 132,
+  "scope": "Controlled integration of the explorer-source-matched local UserRegistry proxy and the hash-pinned official Enygma Public wallet WASM. Own fresh synthetic keys; locally mined registry transactions only. Synthetic note creation/decryption; no vault payment proof, live auditor keys, or deployed live audit records."
+}

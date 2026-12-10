@@ -1,0 +1,60 @@
+{
+  "run": "live-repeat-2026-12-09T17-32-56-164Z",
+  "raw_responses": 38,
+  "receipt_count": 7,
+  "payment_cases": 0,
+  "complete_ui_sequence": false,
+  "recipient_snapshots": {
+    "D-registered": {
+      "utc": "2026-12-09T17:34:10.644Z",
+      "public": "2382.8111",
+      "shielded": "0"
+    }
+  },
+  "recipient_checkpoint_matches": {},
+  "recipient_full_reconciliation": false,
+  "scope": "Receipt and raw-field comparison succeeded; recipient checkpoints separately evaluated. No private-state query or universal privacy claim."
+}
+{
+  "run": "live-repeat-2026-12-09T17-36-46-869Z",
+  "raw_responses": 58,
+  "receipt_count": 11,
+  "payment_cases": 4,
+  "complete_ui_sequence": true,
+  "recipient_snapshots": {
+    "D-registered": {
+      "utc": "2026-12-09T17:37:44.795Z",
+      "public": "2382.8129",
+      "shielded": "0"
+    },
+    "public-23-recipient": {
+      "utc": "2026-12-09T17:38:17.442Z",
+      "public": "2405.8129",
+      "shielded": "0"
+    },
+    "shielded-23-a-recipient": {
+      "utc": "2026-12-09T17:38:33.941Z",
+      "public": "2405.8129",
+      "shielded": "0"
+    },
+    "shielded-41-recipient": {
+      "utc": "2026-12-09T17:38:48.432Z",
+      "public": "2405.8129",
+      "shielded": "64"
+    },
+    "shielded-23-b-recipient": {
+      "utc": "2026-12-09T17:39:02.378Z",
+      "public": "2405.8129",
+      "shielded": "64"
+    }
+  },
+  "recipient_checkpoint_matches": {
+    "public-23-recipient": true,
+    "shielded-23-a-recipient": false,
+    "shielded-41-recipient": true,
+    "shielded-23-b-recipient": false
+  },
+  "recipient_full_reconciliation": false,
+  "scope": "Receipt and raw-field comparison succeeded; recipient checkpoints separately evaluated. No private-state query or universal privacy claim."
+}
+TOTAL 18 new unique receipt cases; 4 matched payments; 96 raw responses
