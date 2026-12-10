@@ -1,0 +1,79 @@
+name: Research reproduction (synthetic and public evidence)
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/reproduce-research.yml'
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify saved package and independently replay public observations
+        working-directory: research-update-20261209
+        run: |
+          set -euo pipefail
+          python3 -B verify-reviewer.py
+          cp -r repo pre-video-audit-20261209/repo
+          python3 -B pre-video-audit-20261209/independent_raw_check.py
+          node pre-video-audit-20261209/hosted_replay.mjs repo
+          cd research-final-checks
+          python3 -B replay-new-raw.py live-repeat-2026-12-09T17-32-56-164Z live-repeat-2026-12-09T17-36-46-869Z
+      - name: Install locked local verifier dependencies and replay synthetic proofs
+        working-directory: research-update-20261209
+        run: |
+          set -euo pipefail
+          cd repo/local-registry-test
+          npm ci --ignore-scripts --no-audit --no-fund
+          export REGISTRY_DEPS="$PWD/node_modules"
+          cd ../../research-final-checks
+          node replay-spend-proof.cjs
+      - name: Retrieve pinned official artifacts and execute fresh synthetic tests
+        working-directory: research-update-20261209
+        run: |
+          set -euo pipefail
+          base="$PWD"
+          native="$base/pre-video-audit-20261209/native-repeat"
+          reg="$base/pre-video-audit-20261209/registry-repeat"
+          proof="$base/research-final-checks/proof-assets"
+          curl -fsS --max-time 60 https://enygma-testnet.rayls.com/assets/index-C4DKo1OO.js -o "$native/wallet-bundle.js"
+          curl -fsS --max-time 60 https://enygma-testnet.rayls.com/assets/crypto-DMoo9bIP.wasm -o "$native/crypto.wasm"
+          curl -fsS --max-time 60 https://enygma-testnet.rayls.com/assets/prover-Cw8aTCDD.wasm -o "$proof/prover.wasm"
+          curl -fsS --max-time 60 https://enygma-testnet.rayls.com/assets/Transfer2in-CSFnye_y.pk -o "$proof/Transfer2in.pk"
+          cd "$native"
+          mv results.json results-archived.json
+          BUNDLE_PATH="$PWD/wallet-bundle.js" WASM_PATH="$PWD/crypto.wasm" node native_test.cjs
+          cd "$base"
+          cp -n repo/local-registry-test/{package.json,package-lock.json,hardhat.config.cjs,protocol.json,test_registry_portable.cjs} "$reg/local-registry-test/"
+          cp -r repo/evidence "$reg/"
+          cp repo/fetch_registry_sources.py "$reg/"
+          python3 "$reg/fetch_registry_sources.py"
+          cd "$reg/local-registry-test"
+          npm ci --ignore-scripts --no-audit --no-fund
+          mv integration-results.json integration-results-archived.json
+          node integration.cjs
+          export REGISTRY_DEPS="$PWD/node_modules"
+          cd "$base/research-final-checks"
+          mv spend-control-extension-results.json spend-control-extension-results-archived.json
+          node spend-control-extension.cjs
+      - name: Archive selected public-safe generated results
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: research-reproduction-results
+          if-no-files-found: warn
+          retention-days: 14
+          path: |
+            research-update-20261209/pre-video-audit-20261209/native-repeat/results.json
+            research-update-20261209/pre-video-audit-20261209/registry-repeat/local-registry-test/integration-results.json
+            research-update-20261209/research-final-checks/spend-control-extension-results.json
+            research-update-20261209/research-final-checks/proof-fixture-replay-report.json
+            research-update-20261209/research-final-checks/final-live-replay-report.json
