@@ -1,0 +1,108 @@
+{
+  "started": "2026-12-10T06:11:52.167Z",
+  "scope": "Offline synthetic note ownership experiment using hash-pinned official wallet crypto/prover and explorer verified Transfer2in verifier runtime installed only on local Hardhat chain. Two synthetic owned input notes, two outputs, 16-level Merkle tree. Auditor decrypts both input notes via escrowed view seed. Valid spend key proof must verify and contain the precomputed root. Recovered view seed substituted as spending secret must not verify against the same known root; independently generated unrelated valid spend secret must not verify against same root. Accept negative case only if proof rejected by circuit or verifier, or proof public root differs; no transactions to live network. No claim of universal security or actual auditor key use.",
+  "chain": "31337",
+  "node": "v22.23.5",
+  "verifier_runtime_sha256": "210d442c462eca891b0621193cf69cd2d53cd0cc5fe94f0a92f645a93e967c2a",
+  "rows": [
+    {
+      "session": 1,
+      "read": true,
+      "positive": {
+        "label": "owner_spend_key",
+        "proverAccepted": true,
+        "verified": true,
+        "rootMatches": true,
+        "tamperedRootAccepted": false,
+        "rootIndices": [
+          3,
+          4
+        ],
+        "publicInputs": 13
+      },
+      "view": {
+        "label": "recovered_view_seed",
+        "proverAccepted": false,
+        "error": "inputs[0]: spendSk must be 32 bytes, got 64"
+      },
+      "wrong": {
+        "label": "unrelated_valid_spend_key",
+        "proverAccepted": false,
+        "error": "prove Transfer2in: constraint #11075 is not satisfied: 1 ⋅ 3228017629104686928184516403065372102410680605856150208819108259741644930311 != 17796429042529028294651242320704272955968907218205719950947630909786106614782"
+      },
+      "derivedView": {
+        "label": "valid_format_spend_key_derived_from_view_seed_hash",
+        "proverAccepted": false,
+        "error": "prove Transfer2in: constraint #11075 is not satisfied: 1 ⋅ 3228017629104686928184516403065372102410680605856150208819108259741644930311 != 14044265852411556170201104226746532342138371392711929922424190942470858733227"
+      },
+      "passed": true
+    },
+    {
+      "session": 2,
+      "read": true,
+      "positive": {
+        "label": "owner_spend_key",
+        "proverAccepted": true,
+        "verified": true,
+        "rootMatches": true,
+        "tamperedRootAccepted": false,
+        "rootIndices": [
+          3,
+          4
+        ],
+        "publicInputs": 13
+      },
+      "view": {
+        "label": "recovered_view_seed",
+        "proverAccepted": false,
+        "error": "inputs[0]: spendSk must be 32 bytes, got 64"
+      },
+      "wrong": {
+        "label": "unrelated_valid_spend_key",
+        "proverAccepted": false,
+        "error": "prove Transfer2in: constraint #11075 is not satisfied: 1 ⋅ 17064165539732336708636654080004621520320117082776316226621787476891211071961 != 19095259354303058536487215792305007734497764389624724390862419194645377216719"
+      },
+      "derivedView": {
+        "label": "valid_format_spend_key_derived_from_view_seed_hash",
+        "proverAccepted": false,
+        "error": "prove Transfer2in: constraint #11075 is not satisfied: 1 ⋅ 17064165539732336708636654080004621520320117082776316226621787476891211071961 != 18616627386229387320711080609681143237492118890187791291756811137956481205473"
+      },
+      "passed": true
+    },
+    {
+      "session": 3,
+      "read": true,
+      "positive": {
+        "label": "owner_spend_key",
+        "proverAccepted": true,
+        "verified": true,
+        "rootMatches": true,
+        "tamperedRootAccepted": false,
+        "rootIndices": [
+          3,
+          4
+        ],
+        "publicInputs": 13
+      },
+      "view": {
+        "label": "recovered_view_seed",
+        "proverAccepted": false,
+        "error": "inputs[0]: spendSk must be 32 bytes, got 64"
+      },
+      "wrong": {
+        "label": "unrelated_valid_spend_key",
+        "proverAccepted": false,
+        "error": "prove Transfer2in: constraint #11075 is not satisfied: 1 ⋅ 15426688216197187466978336085966841743869004132082432817178306493009021745671 != 1006571226552233427584213756725129856231258488572527002875543794748355666654"
+      },
+      "derivedView": {
+        "label": "valid_format_spend_key_derived_from_view_seed_hash",
+        "proverAccepted": false,
+        "error": "prove Transfer2in: constraint #11075 is not satisfied: 1 ⋅ 15426688216197187466978336085966841743869004132082432817178306493009021745671 != 20444413229339586833693686779516986427500246932955524510030131897106031063291"
+      },
+      "passed": true
+    }
+  ],
+  "finished": "2026-12-10T06:12:02.856Z",
+  "passed": 3,
+  "total": 3
+}

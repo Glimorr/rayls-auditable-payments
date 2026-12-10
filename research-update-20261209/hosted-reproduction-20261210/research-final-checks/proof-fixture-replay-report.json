@@ -1,0 +1,27 @@
+{
+  "scope": "Archived synthetic proof replay on local verifier runtime; no new proof generation or live transaction.",
+  "utc": "2026-12-10T06:11:18.480Z",
+  "verifierRuntimeSha256": "210d442c462eca891b0621193cf69cd2d53cd0cc5fe94f0a92f645a93e967c2a",
+  "rows": [
+    {
+      "session": 1,
+      "positive": true,
+      "tampered": false,
+      "pass": true
+    },
+    {
+      "session": 2,
+      "positive": true,
+      "tampered": false,
+      "pass": true
+    },
+    {
+      "session": 3,
+      "positive": true,
+      "tampered": false,
+      "pass": true
+    }
+  ],
+  "passed": 3,
+  "total": 3
+}

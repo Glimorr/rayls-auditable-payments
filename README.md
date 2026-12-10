@@ -53,7 +53,7 @@ cd research-update-20261209
 python3 -B verify-reviewer.py
 ```
 
-Follow START-HERE.md for the independent raw-data replay, fresh official endpoint checks, native registry and proof experiments in a separate scratch copy. There are 108 raw RPC responses (52 original, 56 additional) and 40 additional explorer responses. The original 91 historical direct-vault observations are a distinct sample, not a census or a matched-payment study. No separate public RPC operator or full independent-host native reproduction was verified. The current package includes the unsuccessful run and incomplete checkpoint; no live auditor decryption or security vulnerability is claimed.
+Follow START-HERE.md for the independent raw-data replay, fresh official endpoint checks, native registry and proof experiments in a separate scratch copy. There are 108 raw RPC responses (52 original, 56 additional) and 40 additional explorer responses. The original 91 historical direct-vault observations are a distinct sample, not a census or a matched-payment study. No separate public RPC operator was verified. A subsequent [GitHub-hosted reproduction on December 10](research-update-20261209/hosted-reproduction-20261210/README.md) independently passed the native-wallet checks (240/240), integrated registry and cryptography checks (132/132), three fresh proof sessions and the saved-proof replay. These are supplementary synthetic local-chain runs on another execution environment, not new live payments or another node operator. The current package includes the unsuccessful run and incomplete checkpoint; no live auditor decryption or security vulnerability is claimed.
 
 ## Sources
 
